@@ -41,7 +41,8 @@ local function MakeBuilder(name)
         return inst
     end
 
-    return Prefab(name.."_builder", fn, nil, { name })
+    -- return Prefab(name.."_builder", fn, nil, { name })
+    return Prefab(name.."_builder", fn, nil)
 end
 
 local JES_CHESSPIECES_NAMES =
@@ -55,6 +56,15 @@ local JES_CHESSPIECES_NAMES =
     ["letter_g"] = true,
     ["letter_h"] = true,
     ["letter_i"] = true,
+    ["letter_j"] = true,
+    ["letter_k"] = true,
+    ["letter_l"] = true,
+    ["letter_m"] = true,
+    ["letter_n"] = true,
+    ["letter_o"] = true,
+    ["letter_p"] = true,
+    ["letter_q"] = true,
+    ["letter_r"] = true,
 
     ["number_0"] = true,
     ["number_1"] = true,
