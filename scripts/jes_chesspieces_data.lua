@@ -1,0 +1,76 @@
+local JES_CHESSPIECES_MATERIALS = require("jes_chesspieces_materials")
+
+local JES_CHESSPIECES_LOOKUP =
+{
+    "number_0",
+}
+
+-- Only chesspieces that are already unlocked at the Potter's Wheel.
+local SCULPTING_TECH =
+{
+    number_0 = true,
+}
+
+local function GetChesspieceTech(name)
+    return SCULPTING_TECH[name] and TECH.SCULPTING_ONE or TECH.LOST
+end
+
+local JES_CHESSPIECES_MATERIALS_LOOKUP = {}
+
+for material_name, mat in pairs(JES_CHESSPIECES_MATERIALS) do
+    local ingredients = {}
+
+    for _, ing in ipairs(mat.ingredients) do
+        ingredients[#ingredients + 1] = Ingredient(ing.prefab, ing.value)
+    end
+
+    JES_CHESSPIECES_MATERIALS_LOOKUP[material_name] =
+    {
+        name        = material_name,
+        gymweight   = mat.gymweight,
+        symbols     = mat.symbols,
+        ingredients = ingredients,
+    }
+end
+
+-- Generate the chesspieces for each material and figure.
+local function CreateChesspieces(material_name, piece_list)
+    local material = JES_CHESSPIECES_MATERIALS_LOOKUP[material_name]
+
+    if not material then
+        return {}
+    end
+
+    local result = {}
+
+    for _, name in ipairs(piece_list) do
+        result[#result + 1] =
+        {
+            name        = name,
+            material    = material_name,
+            loot        = material.loot,
+            ingredients = material.ingredients,
+            tech        = GetChesspieceTech(name),
+        }
+    end
+
+    return result
+end
+
+local JES_CHESSPIECES_DATA = {}
+
+for material_name in pairs(JES_CHESSPIECES_MATERIALS_LOOKUP) do
+    local list = CreateChesspieces(material_name, JES_CHESSPIECES_LOOKUP)
+
+    for _, data in ipairs(list) do
+        JES_CHESSPIECES_DATA[#JES_CHESSPIECES_DATA + 1] = data
+    end
+end
+
+return
+{
+    JES_CHESSPIECES_LOOKUP = JES_CHESSPIECES_LOOKUP,
+    JES_CHESSPIECES_DATA   = JES_CHESSPIECES_DATA,
+
+    GetChesspieceTech      = GetChesspieceTech,
+}
