@@ -2,6 +2,16 @@ local JES_CHESSPIECES_MATERIALS = require("jes_chesspieces_materials")
 
 local JES_CHESSPIECES_LOOKUP =
 {
+    "letter_a",
+    "letter_b",
+    "letter_c",
+    "letter_d",
+    "letter_e",
+    "letter_f",
+    "letter_g",
+    "letter_h",
+    "letter_i",
+
     "number_0",
     "number_1",
     "number_2",
@@ -17,6 +27,16 @@ local JES_CHESSPIECES_LOOKUP =
 -- Only chesspieces that are already unlocked at the Potter's Wheel.
 local SCULPTING_TECH =
 {
+    letter_a = true,
+    letter_b = true,
+    letter_c = true,
+    letter_d = true,
+    letter_e = true,
+    letter_f = true,
+    letter_g = true,
+    letter_h = true,
+    letter_i = true,
+
     number_0 = true,
     number_1 = true,
     number_2 = true,

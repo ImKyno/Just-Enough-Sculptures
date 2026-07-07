@@ -46,6 +46,16 @@ end
 
 local JES_CHESSPIECES_NAMES =
 {
+    ["letter_a"] = true,
+    ["letter_b"] = true,
+    ["letter_c"] = true,
+    ["letter_d"] = true,
+    ["letter_e"] = true,
+    ["letter_f"] = true,
+    ["letter_g"] = true,
+    ["letter_h"] = true,
+    ["letter_i"] = true,
+
     ["number_0"] = true,
     ["number_1"] = true,
     ["number_2"] = true,
