@@ -26,4 +26,16 @@ local function AddChesspieceRecipe(name)
     })
 end
 
+-- Numerical Figures.
 AddChesspieceRecipe("number_0")
+AddChesspieceRecipe("number_1")
+AddChesspieceRecipe("number_2")
+AddChesspieceRecipe("number_3")
+AddChesspieceRecipe("number_4")
+AddChesspieceRecipe("number_5")
+AddChesspieceRecipe("number_6")
+AddChesspieceRecipe("number_7")
+AddChesspieceRecipe("number_8")
+AddChesspieceRecipe("number_9")
+
+-- Letter Figures.

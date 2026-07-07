@@ -3,12 +3,30 @@ local JES_CHESSPIECES_MATERIALS = require("jes_chesspieces_materials")
 local JES_CHESSPIECES_LOOKUP =
 {
     "number_0",
+    "number_1",
+    "number_2",
+    "number_3",
+    "number_4",
+    "number_5",
+    "number_6",
+    "number_7",
+    "number_8",
+    "number_9",
 }
 
 -- Only chesspieces that are already unlocked at the Potter's Wheel.
 local SCULPTING_TECH =
 {
     number_0 = true,
+    number_1 = true,
+    number_2 = true,
+    number_3 = true,
+    number_4 = true, 
+    number_5 = true,
+    number_6 = true,
+    number_7 = true,
+    number_8 = true,
+    number_9 = true,
 }
 
 local function GetChesspieceTech(name)

@@ -47,6 +47,15 @@ end
 local JES_CHESSPIECES_NAMES =
 {
     ["number_0"] = true,
+    ["number_1"] = true,
+    ["number_2"] = true,
+    ["number_3"] = true,
+    ["number_4"] = true,
+    ["number_5"] = true,
+    ["number_6"] = true,
+    ["number_7"] = true,
+    ["number_8"] = true,
+    ["number_9"] = true,
 }
 
 for name, _ in pairs(JES_CHESSPIECES_NAMES) do

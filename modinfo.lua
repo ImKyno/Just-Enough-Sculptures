@@ -1,9 +1,9 @@
-name                           = "Just Enough Sculptures"
+name                           = "Just Enough Statues"
 version                        = "1.0-A"
 
 description                    =
 [[
-󰀪 Adds new Sculptures to the Potter's Wheel!
+󰀏 Adds new Sculptures to the Potter's Wheel!
 
 󰀌 Mod Version: 1.0-A
 󰀧 Update: Mod Launch
@@ -17,7 +17,7 @@ dst_compatible                 = true
 all_clients_require_mod        = true
 client_only_mod                = false
 
-server_filter_tags             = { "Just Enough Sculptures", "JES", "Sculptures", "Entertainment", "Kyno" }
+server_filter_tags             = { "Just Enough Statues", "JES", "Statues", "Entertainment", "Kyno" }
 
 icon                           = "ModiconJES.tex"
 icon_atlas                     = "ModiconJES.xml"
