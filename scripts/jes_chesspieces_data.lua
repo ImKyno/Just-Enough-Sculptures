@@ -1,49 +1,53 @@
 -- Chesspieces are registered in here and loaded in "prefabs/jes_chesspieces.lua"
 -- Please do not modify or add new entries in here through your mod.
 
-local WEIGHT = TUNING.JES_CHESSPIECES_GYMWEIGHT
+local WEIGHT_LOW = TUNING.JES_CHESSPIECES_GYMWEIGHT -- 2
+local WEIGHT_MED = 3
 
 local JES_CHESSPIECES =
 {
-    -- Alphabet Figures.
-    { name = "letter_a", gymweight = WEIGHT },
-    { name = "letter_b", gymweight = WEIGHT },
-    { name = "letter_c", gymweight = WEIGHT },
-    { name = "letter_d", gymweight = WEIGHT },
-    { name = "letter_e", gymweight = WEIGHT },
-    { name = "letter_f", gymweight = WEIGHT },
-    { name = "letter_g", gymweight = WEIGHT },
-    { name = "letter_h", gymweight = WEIGHT },
-    { name = "letter_i", gymweight = WEIGHT },
-    { name = "letter_j", gymweight = WEIGHT },
-    { name = "letter_k", gymweight = WEIGHT },
-    { name = "letter_l", gymweight = WEIGHT },
-    { name = "letter_m", gymweight = WEIGHT },
-    { name = "letter_n", gymweight = WEIGHT },
-    { name = "letter_o", gymweight = WEIGHT },
-    { name = "letter_p", gymweight = WEIGHT },
-    { name = "letter_q", gymweight = WEIGHT },
-    { name = "letter_r", gymweight = WEIGHT },
-    { name = "letter_s", gymweight = WEIGHT },
-    { name = "letter_t", gymweight = WEIGHT },
-    { name = "letter_u", gymweight = WEIGHT },
-    { name = "letter_v", gymweight = WEIGHT },
-    { name = "letter_w", gymweight = WEIGHT },
-    { name = "letter_x", gymweight = WEIGHT },
-    { name = "letter_y", gymweight = WEIGHT },
-    { name = "letter_z", gymweight = WEIGHT },
+    { name = "glommer",  gymweight = WEIGHT_MED, trans = 0.9 },
 
-    -- Numeric Figures.
-    { name = "number_0", gymweight = WEIGHT },
-    { name = "number_1", gymweight = WEIGHT },
-    { name = "number_2", gymweight = WEIGHT },
-    { name = "number_3", gymweight = WEIGHT },
-    { name = "number_4", gymweight = WEIGHT },
-    { name = "number_5", gymweight = WEIGHT },
-    { name = "number_6", gymweight = WEIGHT },
-    { name = "number_7", gymweight = WEIGHT },
-    { name = "number_8", gymweight = WEIGHT },
-    { name = "number_9", gymweight = WEIGHT },
+    { name = "letter_a", gymweight = WEIGHT_LOW },
+    { name = "letter_b", gymweight = WEIGHT_LOW },
+    { name = "letter_c", gymweight = WEIGHT_LOW },
+    { name = "letter_d", gymweight = WEIGHT_LOW },
+    { name = "letter_e", gymweight = WEIGHT_LOW },
+    { name = "letter_f", gymweight = WEIGHT_LOW },
+    { name = "letter_g", gymweight = WEIGHT_LOW },
+    { name = "letter_h", gymweight = WEIGHT_LOW },
+    { name = "letter_i", gymweight = WEIGHT_LOW },
+    { name = "letter_j", gymweight = WEIGHT_LOW },
+    { name = "letter_k", gymweight = WEIGHT_LOW },
+    { name = "letter_l", gymweight = WEIGHT_LOW },
+    { name = "letter_m", gymweight = WEIGHT_LOW },
+    { name = "letter_n", gymweight = WEIGHT_LOW },
+    { name = "letter_o", gymweight = WEIGHT_LOW },
+    { name = "letter_p", gymweight = WEIGHT_LOW },
+    { name = "letter_q", gymweight = WEIGHT_LOW },
+    { name = "letter_r", gymweight = WEIGHT_LOW },
+    { name = "letter_s", gymweight = WEIGHT_LOW },
+    { name = "letter_t", gymweight = WEIGHT_LOW },
+    { name = "letter_u", gymweight = WEIGHT_LOW },
+    { name = "letter_v", gymweight = WEIGHT_LOW },
+    { name = "letter_w", gymweight = WEIGHT_LOW },
+    { name = "letter_x", gymweight = WEIGHT_LOW },
+    { name = "letter_y", gymweight = WEIGHT_LOW },
+    { name = "letter_z", gymweight = WEIGHT_LOW },
+
+    { name = "number_0", gymweight = WEIGHT_LOW },
+    { name = "number_1", gymweight = WEIGHT_LOW },
+    { name = "number_2", gymweight = WEIGHT_LOW },
+    { name = "number_3", gymweight = WEIGHT_LOW },
+    { name = "number_4", gymweight = WEIGHT_LOW },
+    { name = "number_5", gymweight = WEIGHT_LOW },
+    { name = "number_6", gymweight = WEIGHT_LOW },
+    { name = "number_7", gymweight = WEIGHT_LOW },
+    { name = "number_8", gymweight = WEIGHT_LOW },
+    { name = "number_9", gymweight = WEIGHT_LOW },
+
+    { name = "wolfgang", gymweight = WEIGHT_MED },
+    { name = "wendy",    gymweight = WEIGHT_LOW },
 }
 
 local JES_SCRAPBOOK = {}

@@ -16,6 +16,8 @@ modimport("main/init_main")
 -- NEEDS TO BE LOADED AFTER STRINGS AND MAIN IMPORTS.
 require("jes_main")
 
+modimport("postinit/init_postinit")
+
 -- Drops statues in a perfect grid. Currently for debug only.
 if TUNING.JES_DEBUG_MODE then
     AddComponentPostInit("inventory", function(self)

@@ -4,6 +4,7 @@ local INIT_MAIN =
     "jes_prefabs",
     "jes_tuning",
     "jes_recipes",
+    "jes_recipes_sorting",
 }
 
 for _, v in pairs(INIT_MAIN) do

@@ -113,6 +113,9 @@ local function MakeChesspiece(pieceid, materialid)
         inst.entity:AddSoundEmitter()
         inst.entity:AddNetwork()
 
+        local scale = JES_CHESSPIECES[pieceid].trans or 1
+        inst.Transform:SetScale(scale, scale, scale)
+
         MakeHeavyObstaclePhysics(inst, PHYSICS_RADIUS)
         inst:SetPhysicsRadiusOverride(PHYSICS_RADIUS)
 

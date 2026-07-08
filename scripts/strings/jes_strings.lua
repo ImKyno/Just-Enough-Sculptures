@@ -89,3 +89,79 @@ for _, letter in ipairs(CHESSPIECE_LETTERS) do
     STRINGS.RECIPE_DESC[prefab.."_DESC"] = "A sculpture of the letter "..letter.."."
     SetItemsDescribeStrings(prefab, CHESSPIECE_LETTER)
 end
+
+local CHESSPIECE_GLOMMER =
+{
+    GENERIC      = "It's that creature, carved in stone.",
+    WILLOW       = "Boring. I'd rather see the real one on fire.",
+    WOLFGANG     = "Tiny fuzzy friend becomes mighty statue!",
+    WENDY        = "Even in stone, it seems peacefully asleep.",
+    WX78         = "INSECT PRESERVED IN MINERAL FORM",
+    WICKERBOTTOM = "An admirable sculpture of the elusive full moon creature.",
+    WOODIE       = "Looks just like the little fella, eh?",
+    WAXWELL      = "A surprisingly flattering likeness.",
+    WATHGRITHR   = "The gentle winged beast immortalized in stone!",
+    WEBBER       = "Hi! Oh... it's just a statue.",
+    WINONA       = "Pretty nice craftsmanship, if you ask me.",
+    WORTOX       = "No soul to frolic with, only cold stone.",
+    WARLY        = "A delightful subject, though not particularly appetizing.",
+    WORMWOOD     = "Stone Friend",
+    WALTER       = "One of the friendliest creatures around.",
+    WURT         = "Bug friend statue!",
+    WANDA        = "Time has stopped for this creature forever.",
+}
+
+STRINGS.NAMES.CHESSPIECE_GLOMMER = "Glommer Figure"
+STRINGS.NAMES.CHESSPIECE_GLOMMER_SKETCH = "Glommer Figure Sketch"
+STRINGS.RECIPE_DESC.CHESSPIECE_GLOMMER_DESC = "Bzzort. Zzort."
+SetItemsDescribeStrings("CHESSPIECE_GLOMMER", CHESSPIECE_GLOMMER)
+
+local CHESSPIECE_WOLFGANG =
+{
+    GENERIC      = "PLACEHOLDER",
+    WILLOW       = "PLACEHOLDER",
+    WOLFGANG     = "PLACEHOLDER",
+    WENDY        = "PLACEHOLDER",
+    WX78         = "PLACEHOLDER",
+    WICKERBOTTOM = "PLACEHOLDER",
+    WOODIE       = "PLACEHOLDER",
+    WAXWELL      = "PLACEHOLDER",
+    WATHGRITHR   = "PLACEHOLDER",
+    WEBBER       = "PLACEHOLDER",
+    WINONA       = "PLACEHOLDER",
+    WORTOX       = "PLACEHOLDER",
+    WARLY        = "PLACEHOLDER",
+    WORMWOOD     = "PLACEHOLDER",
+    WALTER       = "PLACEHOLDER",
+    WURT         = "PLACEHOLDER",
+    WANDA        = "PLACEHOLDER",
+}
+
+STRINGS.NAMES.CHESSPIECE_WOLFGANG = "\"The Strongman\" Figure"
+STRINGS.RECIPE_DESC.CHESSPIECE_WOLFGANG_DESC = "I am mighty! No one is mightier!"
+SetItemsDescribeStrings("CHESSPIECE_WOLFGANG", CHESSPIECE_WOLFGANG)
+
+local CHESSPIECE_WENDY =
+{
+    GENERIC      = "PLACEHOLDER",
+    WILLOW       = "PLACEHOLDER",
+    WOLFGANG     = "PLACEHOLDER",
+    WENDY        = "PLACEHOLDER",
+    WX78         = "PLACEHOLDER",
+    WICKERBOTTOM = "PLACEHOLDER",
+    WOODIE       = "PLACEHOLDER",
+    WAXWELL      = "PLACEHOLDER",
+    WATHGRITHR   = "PLACEHOLDER",
+    WEBBER       = "PLACEHOLDER",
+    WINONA       = "PLACEHOLDER",
+    WORTOX       = "PLACEHOLDER",
+    WARLY        = "PLACEHOLDER",
+    WORMWOOD     = "PLACEHOLDER",
+    WALTER       = "PLACEHOLDER",
+    WURT         = "PLACEHOLDER",
+    WANDA        = "PLACEHOLDER",
+}
+
+STRINGS.NAMES.CHESSPIECE_WENDY = "\"The Bereaved\" Figure"
+STRINGS.RECIPE_DESC.CHESSPIECE_WENDY_DESC = "Abigail? Come back! I'm not done playing with you."
+SetItemsDescribeStrings("CHESSPIECE_WENDY", CHESSPIECE_WENDY)
