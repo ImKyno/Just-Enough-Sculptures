@@ -27,8 +27,6 @@ local function MakeBuilder(name)
         inst.persists = false
         inst:DoTaskInTime(0, inst.Remove)
 
-        inst:SetPrefabNameOverride(name)
-
         inst.entity:SetPristine()
 
         if not TheWorld.ismastersim then
@@ -65,6 +63,14 @@ local JES_CHESSPIECES_NAMES =
     ["letter_p"] = true,
     ["letter_q"] = true,
     ["letter_r"] = true,
+    ["letter_s"] = true,
+    ["letter_t"] = true,
+    ["letter_u"] = true,
+    ["letter_v"] = true,
+    ["letter_w"] = true,
+    ["letter_x"] = true,
+    ["letter_y"] = true,
+    ["letter_z"] = true,
 
     ["number_0"] = true,
     ["number_1"] = true,
