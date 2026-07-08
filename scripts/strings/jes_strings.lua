@@ -40,7 +40,7 @@ for num, name in pairs(CHESSPIECE_NUMBERS) do
     local prefab = "CHESSPIECE_NUMBER_"..num
 
     STRINGS.NAMES[prefab] = "Number "..name.." Figure"
-    STRINGS.RECIPE_DESC[prefab] = "A sculpture of the number "..string.lower(name).."."
+    STRINGS.RECIPE_DESC[prefab.."_DESC"] = "A sculpture of the number "..string.lower(name).."."
     SetItemsDescribeStrings(prefab, CHESSPIECE_NUMBER)
 end
 
@@ -67,14 +67,18 @@ local CHESSPIECE_LETTER =
 
 local CHESSPIECE_LETTERS =
 {
-    "A", "B", "C",
-    "D", "E", "F",
-    "G", "H", "I",
-    "J", "K", "L",
-    "M", "N", "O",
-    "P", "Q", "R",
-    "S", "T", "U",
-    "V", "W", "X",
+    "A", "B",
+    "C", "D",
+    "E", "F",
+    "G", "H",
+    "I", "J",
+    "K", "L",
+    "M", "N",
+    "O", "P",
+    "Q", "R",
+    "S", "T",
+    "U", "V",
+    "W", "X",
     "Y", "Z",
 }
 
@@ -82,6 +86,6 @@ for _, letter in ipairs(CHESSPIECE_LETTERS) do
     local prefab = "CHESSPIECE_LETTER_"..letter
 
     STRINGS.NAMES[prefab] = "Letter "..letter.." Figure"
-    STRINGS.RECIPE_DESC[prefab] = "A sculpture of the letter "..letter.."."
+    STRINGS.RECIPE_DESC[prefab.."_DESC"] = "A sculpture of the letter "..letter.."."
     SetItemsDescribeStrings(prefab, CHESSPIECE_LETTER)
 end

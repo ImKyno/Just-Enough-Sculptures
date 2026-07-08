@@ -9,3 +9,7 @@ local INIT_MAIN =
 for _, v in pairs(INIT_MAIN) do
     modimport("main/"..v)
 end
+
+if TUNING.JES_SCRAPBOOK then
+    modimport("main/jes_scrapbook")
+end

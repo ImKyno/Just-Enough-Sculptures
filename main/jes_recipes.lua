@@ -16,10 +16,10 @@ local function AddChesspieceRecipe(name)
     {
         nounlock     = true,
         nameoverride = "chesspiece_"..name,
-        description  = "chesspiece_"..name,
+        description  = "chesspiece_"..name.."_desc",
         actionstr    = "SCULPTING",
         atlas        = ModAtlas,
-        image        = "chesspiece_"..name.."_marble.tex", -- Using marble as the default icon.
+        image        = "chesspiece_"..name..".tex", -- Using marble as the default icon.
     },
     {
         "CRAFTING_STATION"

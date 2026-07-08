@@ -3,7 +3,7 @@ version                        = "1.0-A"
 
 description                    =
 [[
-󰀏 Adds new Sculptures to the Potter's Wheel!
+󰀏 Adds brand-new Sculptures to the Potter's Wheel!
 
 󰀌 Mod Version: 1.0-A
 󰀧 Update: Mod Launch
@@ -37,9 +37,9 @@ local GENERAL_HOVER            = "General options for the entire Mod."
 local SEPARATOR_LABEL          = "- - - - - - - - - - - - - -"
 local SEPARATOR_HOVER          = "- - - - - - - - - - - - - -"
 
-local MOD_SCRAPBOOK_LABEL      = "Mod Scrapbook"
-local MOD_SCRAPBOOK_HOVER      = "Choose if the Mod's contents should be added to the Scrapbook."
-local MOD_SCRAPBOOK_OPTIONS    =
+local SCRAPBOOK_LABEL          = "Mod Scrapbook"
+local SCRAPBOOK_HOVER          = "Choose if the Mod's contents should be added to the Scrapbook."
+local SCRAPBOOK_OPTIONS        =
 {
     {
         description            = "Disabled",
@@ -55,6 +55,8 @@ local MOD_SCRAPBOOK_OPTIONS    =
 
 configuration_options          =
 {
+    -- There's just one option to justify using this separator...
+    --[[
     {
         name                   = "GENERAL",
         label                  = GENERAL_LABEL,
@@ -62,11 +64,12 @@ configuration_options          =
         options                = NONE_OPTIONS,
         default                = false
     },
+    ]]--
     {
-        name                   = "MOD_SCRAPBOOK",
-        label                  = MOD_SCRAPBOOK_LABEL,
-        hover                  = MOD_SCRAPBOOK_HOVER,
-        options                = MOD_SCRAPBOOK_OPTIONS,
+        name                   = "SCRAPBOOK",
+        label                  = SCRAPBOOK_LABEL,
+        hover                  = SCRAPBOOK_HOVER,
+        options                = SCRAPBOOK_OPTIONS,
         default                = true
     },
 }

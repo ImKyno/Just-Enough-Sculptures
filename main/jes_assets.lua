@@ -11,113 +11,147 @@ Assets =
 
 local JES_ICONS =
 {
-    "chesspiece_letter_a_marble",
+    "chesspiece_letter_a",
     "chesspiece_letter_a_moonglass",
     "chesspiece_letter_a_stone",
-    "chesspiece_letter_b_marble",
+
+    "chesspiece_letter_b",
     "chesspiece_letter_b_moonglass",
     "chesspiece_letter_b_stone",
-    "chesspiece_letter_c_marble",
+
+    "chesspiece_letter_c",
     "chesspiece_letter_c_moonglass",
     "chesspiece_letter_c_stone",
-    "chesspiece_letter_d_marble",
+
+    "chesspiece_letter_d",
     "chesspiece_letter_d_moonglass",
     "chesspiece_letter_d_stone",
-    "chesspiece_letter_e_marble",
+
+    "chesspiece_letter_e",
     "chesspiece_letter_e_moonglass",
     "chesspiece_letter_e_stone",
-    "chesspiece_letter_f_marble",
+
+    "chesspiece_letter_f",
     "chesspiece_letter_f_moonglass",
     "chesspiece_letter_f_stone",
-    "chesspiece_letter_g_marble",
+
+    "chesspiece_letter_g",
     "chesspiece_letter_g_moonglass",
     "chesspiece_letter_g_stone",
-    "chesspiece_letter_h_marble",
+
+    "chesspiece_letter_h",
     "chesspiece_letter_h_moonglass",
     "chesspiece_letter_h_stone",
-    "chesspiece_letter_i_marble",
+
+    "chesspiece_letter_i",
     "chesspiece_letter_i_moonglass",
     "chesspiece_letter_i_stone",
-    "chesspiece_letter_j_marble",
+
+    "chesspiece_letter_j",
     "chesspiece_letter_j_moonglass",
     "chesspiece_letter_j_stone",
-    "chesspiece_letter_k_marble",
+
+    "chesspiece_letter_k",
     "chesspiece_letter_k_moonglass",
     "chesspiece_letter_k_stone",
-    "chesspiece_letter_l_marble",
+
+    "chesspiece_letter_l",
     "chesspiece_letter_l_moonglass",
     "chesspiece_letter_l_stone",
-    "chesspiece_letter_m_marble",
+
+    "chesspiece_letter_m",
     "chesspiece_letter_m_moonglass",
     "chesspiece_letter_m_stone",
-    "chesspiece_letter_n_marble",
+
+    "chesspiece_letter_n",
     "chesspiece_letter_n_moonglass",
     "chesspiece_letter_n_stone",
-    "chesspiece_letter_o_marble",
+
+    "chesspiece_letter_o",
     "chesspiece_letter_o_moonglass",
     "chesspiece_letter_o_stone",
-    "chesspiece_letter_p_marble",
+
+    "chesspiece_letter_p",
     "chesspiece_letter_p_moonglass",
     "chesspiece_letter_p_stone",
-    "chesspiece_letter_q_marble",
+
+    "chesspiece_letter_q",
     "chesspiece_letter_q_moonglass",
     "chesspiece_letter_q_stone",
-    "chesspiece_letter_r_marble",
+
+    "chesspiece_letter_r",
     "chesspiece_letter_r_moonglass",
     "chesspiece_letter_r_stone",
-    "chesspiece_letter_s_marble",
+
+    "chesspiece_letter_s",
     "chesspiece_letter_s_moonglass",
     "chesspiece_letter_s_stone",
-    "chesspiece_letter_t_marble",
+
+    "chesspiece_letter_t",
     "chesspiece_letter_t_moonglass",
     "chesspiece_letter_t_stone",
-    "chesspiece_letter_u_marble",
+
+    "chesspiece_letter_u",
     "chesspiece_letter_u_moonglass",
     "chesspiece_letter_u_stone",
-    "chesspiece_letter_v_marble",
+
+    "chesspiece_letter_v",
     "chesspiece_letter_v_moonglass",
     "chesspiece_letter_v_stone",
-    "chesspiece_letter_w_marble",
+
+    "chesspiece_letter_w",
     "chesspiece_letter_w_moonglass",
     "chesspiece_letter_w_stone",
-    "chesspiece_letter_x_marble",
+
+    "chesspiece_letter_x",
     "chesspiece_letter_x_moonglass",
     "chesspiece_letter_x_stone",
-    "chesspiece_letter_y_marble",
+
+    "chesspiece_letter_y",
     "chesspiece_letter_y_moonglass",
     "chesspiece_letter_y_stone",
-    "chesspiece_letter_z_marble",
+
+    "chesspiece_letter_z",
     "chesspiece_letter_z_moonglass",
     "chesspiece_letter_z_stone",
 
-    "chesspiece_number_0_marble",
+    "chesspiece_number_0",
     "chesspiece_number_0_moonglass",
     "chesspiece_number_0_stone",
-    "chesspiece_number_1_marble",
+
+    "chesspiece_number_1",
     "chesspiece_number_1_moonglass",
     "chesspiece_number_1_stone",
-    "chesspiece_number_2_marble",
+
+    "chesspiece_number_2",
     "chesspiece_number_2_moonglass",
     "chesspiece_number_2_stone",
-    "chesspiece_number_3_marble",
+
+    "chesspiece_number_3",
     "chesspiece_number_3_moonglass",
     "chesspiece_number_3_stone",
-    "chesspiece_number_4_marble",
+
+    "chesspiece_number_4",
     "chesspiece_number_4_moonglass",
     "chesspiece_number_4_stone",
-    "chesspiece_number_5_marble",
+
+    "chesspiece_number_5",
     "chesspiece_number_5_moonglass",
     "chesspiece_number_5_stone",
-    "chesspiece_number_6_marble",
+
+    "chesspiece_number_6",
     "chesspiece_number_6_moonglass",
     "chesspiece_number_6_stone",
-    "chesspiece_number_7_marble",
+
+    "chesspiece_number_7",
     "chesspiece_number_7_moonglass",
     "chesspiece_number_7_stone",
-    "chesspiece_number_8_marble",
+
+    "chesspiece_number_8",
     "chesspiece_number_8_moonglass",
     "chesspiece_number_8_stone",
-    "chesspiece_number_9_marble",
+
+    "chesspiece_number_9",
     "chesspiece_number_9_moonglass",
     "chesspiece_number_9_stone",
 }
