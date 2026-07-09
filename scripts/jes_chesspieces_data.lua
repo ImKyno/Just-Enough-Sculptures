@@ -6,7 +6,14 @@ local WEIGHT_MED = 3
 
 local JES_CHESSPIECES =
 {
-    { name = "glommer",  gymweight = WEIGHT_MED, trans = 0.9 },
+    { name = "glommer",  gymweight = WEIGHT_MED },
+    { name = "harp",     gymweight = WEIGHT_MED },
+    { name = "angel",    gymweight = WEIGHT_MED },
+    { name = "pillar",   gymweight = WEIGHT_MED },
+    { name = "comedy",   gymweight = WEIGHT_MED },
+    { name = "tragedy",  gymweight = WEIGHT_MED },
+    { name = "vase",     gymweight = WEIGHT_MED },
+    { name = "pawn2",    gymweight = WEIGHT_MED },
 
     { name = "letter_a", gymweight = WEIGHT_LOW },
     { name = "letter_b", gymweight = WEIGHT_LOW },
@@ -45,9 +52,6 @@ local JES_CHESSPIECES =
     { name = "number_7", gymweight = WEIGHT_LOW },
     { name = "number_8", gymweight = WEIGHT_LOW },
     { name = "number_9", gymweight = WEIGHT_LOW },
-
-    { name = "wolfgang", gymweight = WEIGHT_MED },
-    { name = "wendy",    gymweight = WEIGHT_LOW },
 }
 
 local JES_SCRAPBOOK = {}

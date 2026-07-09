@@ -26,6 +26,13 @@ local function AddChesspieceRecipe(name, lost)
     })
 end
 
+AddChesspieceRecipe("pillar",  true)
+AddChesspieceRecipe("vase",    true)
+AddChesspieceRecipe("harp",    true)
+AddChesspieceRecipe("angel",   true)
+AddChesspieceRecipe("pawn2",   true)
+AddChesspieceRecipe("comedy",  true)
+AddChesspieceRecipe("tragedy", true)
 AddChesspieceRecipe("glommer", true)
 
 AddChesspieceRecipe("letter_a")
@@ -65,30 +72,3 @@ AddChesspieceRecipe("number_6")
 AddChesspieceRecipe("number_7")
 AddChesspieceRecipe("number_8")
 AddChesspieceRecipe("number_9")
-
--- Generic function to create character exclusive chesspiece recipes.
-local function AddChesspieceCharacterRecipe(name, tag)
-    AddCharacterRecipe("chesspiece_"..name.."_builder",
-    {
-        Ingredient(TECH_INGREDIENT.SCULPTING, 2),
-        Ingredient("rocks", 2)
-    },
-    TECH.SCULPTING_ONE,
-    {
-        builder_tag  = tag,
-        station_tag  = "sculpting_station",
-        force_hint   = true,
-        nounlock     = true,
-        nameoverride = "chesspiece_"..name,
-        description  = "chesspiece_"..name.."_desc",
-        actionstr    = "SCULPTING",
-        atlas        = ModAtlas,
-        image        = "chesspiece_"..name..".tex",
-    },
-    {
-        string.upper(name), "CRAFTING_STATION"
-    })
-end
-
-AddChesspieceCharacterRecipe("wolfgang", "strongman")
-AddChesspieceCharacterRecipe("wendy",    "ghostlyfriend")

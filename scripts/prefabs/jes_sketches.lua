@@ -6,6 +6,13 @@ local assets =
 local JES_SKETCHES =
 {
     { item = "chesspiece_glommer", recipe = "chesspiece_glommer_builder", image = "chesspiece_glommer_sketch" },
+    { item = "chesspiece_harp",    recipe = "chesspiece_harp_builder",    image = "chesspiece_harp_sketch"    },
+    { item = "chesspiece_angel",   recipe = "chesspiece_angel_builder",   image = "chesspiece_angel_sketch"   },
+    { item = "chesspiece_pillar",  recipe = "chesspiece_pillar_builder",  image = "chesspiece_pillar_sketch"  },
+    { item = "chesspiece_comedy",  recipe = "chesspiece_comedy_builder",  image = "chesspiece_comedy_sketch"  },
+    { item = "chesspiece_tragedy", recipe = "chesspiece_tragedy_builder", image = "chesspiece_tragedy_sketch" },
+    { item = "chesspiece_vase",    recipe = "chesspiece_vase_builder",    image = "chesspiece_vase_sketch"    },
+    { item = "chesspiece_pawn2",   recipe = "chesspiece_pawn2_builder",   image = "chesspiece_pawn2_sketch"   },
 }
 
 local function GetSketchID(item)

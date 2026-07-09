@@ -34,5 +34,4 @@ local function SortAfter(a, b, filter_name)
     SortRecipe(a, b, filter_name, 1)
 end
 
-SortBefore("chesspiece_wolfgang_builder", "chesspiece_hornucopia_builder", "CRAFTING_STATION")
-SortBefore("chesspiece_wendy_builder",    "chesspiece_hornucopia_builder", "CRAFTING_STATION")
+SortBefore("chesspiece_pillar_builder", "chesspiece_pipe_builder")
