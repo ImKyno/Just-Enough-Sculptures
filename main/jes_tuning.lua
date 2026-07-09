@@ -1,10 +1,11 @@
 local _G      = GLOBAL
 local require = _G.require
 
-TUNING.JES_DEBUG_MODE = true -- Turn off on workshop releases.
+TUNING.JES_DEBUG_MODE = false -- Turn off on workshop releases.
 
 TUNING.JES_SCRAPBOOK = GetModConfigData("SCRAPBOOK")
 
+TUNING.JES_COMMON_SKETCH_CHANCE = 0.10
 TUNING.JES_TUMBLEWEED_SKETCH_CHANCE = 0.01
 
 TUNING.JES_CHESSPIECES_WORKLEFT = 1

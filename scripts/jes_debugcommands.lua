@@ -9,6 +9,32 @@ local MATERIALS =
     stone     = "cutstone",
 }
 
+local SKETCHES =
+{
+    "chesspiece_glommer_sketch",
+    "chesspiece_harp_sketch",
+    "chesspiece_angel_sketch",
+    "chesspiece_pillar_sketch",
+    "chesspiece_comedy_sketch",
+    "chesspiece_tragedy_sketch",
+    "chesspiece_vase_sketch",
+    "chesspiece_pawn2_sketch",
+    "chesspiece_heart_sketch",
+}
+
+-- Gives all Modded Sketches.
+function c_giveallsketches()
+    local player = ConsoleCommandPlayer()
+
+    if player ~= nil then
+        c_select(player)
+
+        for k, v in pairs(SKETCHES) do
+            c_give(v, nil, true)
+        end
+    end
+end
+
 -- Spawns a specific statue already in the Potter's Wheel.
 -- c_spawnstatue("chesspiece_number_0", "marble")
 -- c_spawnstatue("chesspiece_number_0", "moonglass")

@@ -34,6 +34,7 @@ AddChesspieceRecipe("pawn2",   true)
 AddChesspieceRecipe("comedy",  true)
 AddChesspieceRecipe("tragedy", true)
 AddChesspieceRecipe("glommer", true)
+AddChesspieceRecipe("heart",   true)
 
 AddChesspieceRecipe("letter_a")
 AddChesspieceRecipe("letter_b")

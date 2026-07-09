@@ -6,14 +6,15 @@ local WEIGHT_MED = 3
 
 local JES_CHESSPIECES =
 {
-    { name = "glommer",  gymweight = WEIGHT_MED },
-    { name = "harp",     gymweight = WEIGHT_MED },
-    { name = "angel",    gymweight = WEIGHT_MED },
-    { name = "pillar",   gymweight = WEIGHT_MED },
-    { name = "comedy",   gymweight = WEIGHT_MED },
-    { name = "tragedy",  gymweight = WEIGHT_MED },
-    { name = "vase",     gymweight = WEIGHT_MED },
-    { name = "pawn2",    gymweight = WEIGHT_MED },
+    { name = "glommer",  gymweight = WEIGHT_MED, scale = 1.2, offsetx = 20, offsety = 35, offsetbgy = -50 },
+    { name = "harp",     gymweight = WEIGHT_MED, scale = 1.3, offsetx = 15, offsety = 40, offsetbgy = -50 },
+    { name = "angel",    gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 35, offsetbgy = -50 },
+    { name = "pillar",   gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 35, offsetbgy = -50 },
+    { name = "comedy",   gymweight = WEIGHT_MED, scale = 1.2, offsetx = 20, offsety = 40, offsetbgy = -50 },
+    { name = "tragedy",  gymweight = WEIGHT_MED, scale = 1.2, offsetx = 20, offsety = 40, offsetbgy = -50 },
+    { name = "vase",     gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 60, offsetbgy = -70 },
+    { name = "pawn2",    gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 40, offsetbgy = -50 },
+    { name = "heart",    gymweight = WEIGHT_MED },
 
     { name = "letter_a", gymweight = WEIGHT_LOW },
     { name = "letter_b", gymweight = WEIGHT_LOW },
@@ -77,7 +78,7 @@ for _, piece in ipairs(JES_CHESSPIECES) do
         scale         = piece.scale     or 2,
         animoffsetx   = piece.offsetx   or 70,
         animoffsety   = piece.offsety   or 60,
-        animoffsetbgx = piece.offsetbgx or 30,
+        animoffsetbgx = piece.offsetbgx or 0,
         animoffsetbgy = piece.offsetbgy or -50,
     }
 end

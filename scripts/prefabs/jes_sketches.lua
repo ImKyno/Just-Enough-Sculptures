@@ -13,6 +13,7 @@ local JES_SKETCHES =
     { item = "chesspiece_tragedy", recipe = "chesspiece_tragedy_builder", image = "chesspiece_tragedy_sketch" },
     { item = "chesspiece_vase",    recipe = "chesspiece_vase_builder",    image = "chesspiece_vase_sketch"    },
     { item = "chesspiece_pawn2",   recipe = "chesspiece_pawn2_builder",   image = "chesspiece_pawn2_sketch"   },
+    { item = "chesspiece_heart",   recipe = "chesspiece_heart_builder",   image = "chesspiece_heart_sketch"   },
 }
 
 local function GetSketchID(item)

@@ -4,6 +4,7 @@ local INIT_POSTINIT_PREFABS =
 {
     "glommer",
     "marblepillar",
+    "player",
     "sculptingtable",
     "statue_marble",
     "statueharp",

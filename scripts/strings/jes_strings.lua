@@ -290,3 +290,28 @@ local CHESSPIECE_PAWN2 =
 STRINGS.NAMES.CHESSPIECE_PAWN2 = "\"The Pawn\" Figure"
 STRINGS.RECIPE_DESC.CHESSPIECE_PAWN2_DESC = "The weakeast piece in the board can turn into the most powerful one."
 SetItemsDescribeStrings("CHESSPIECE_PAWN2", CHESSPIECE_PAWN2)
+
+local CHESSPIECE_HEART =
+{
+    GENERIC      = "PLACEHOLDER",
+    WILLOW       = "PLACEHOLDER",
+    WOLFGANG     = "PLACEHOLDER",
+    WENDY        = "PLACEHOLDER",
+    WX78         = "PLACEHOLDER",
+    WICKERBOTTOM = "PLACEHOLDER",
+    WOODIE       = "PLACEHOLDER",
+    WAXWELL      = "PLACEHOLDER",
+    WATHGRITHR   = "PLACEHOLDER",
+    WEBBER       = "PLACEHOLDER",
+    WINONA       = "PLACEHOLDER",
+    WORTOX       = "PLACEHOLDER",
+    WARLY        = "PLACEHOLDER",
+    WORMWOOD     = "PLACEHOLDER",
+    WALTER       = "PLACEHOLDER",
+    WURT         = "PLACEHOLDER",
+    WANDA        = "PLACEHOLDER",
+}
+
+STRINGS.NAMES.CHESSPIECE_HEART = "Heart Figure"
+STRINGS.RECIPE_DESC.CHESSPIECE_HEART_DESC = "Take heart and do not relent!"
+SetItemsDescribeStrings("CHESSPIECE_HEART", CHESSPIECE_HEART)
