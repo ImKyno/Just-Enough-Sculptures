@@ -31,8 +31,15 @@ if TUNING.JES_DEBUG_MODE then
                 if not player.sg:HasStateTag("busy") and self:CanAccessItem(item) and playercontroller then
                     local pos = playercontroller:GetRemotePredictPosition() or player:GetPosition()
 
-                    pos.x = math.floor(pos.x) + 0.4
-                    pos.z = math.floor(pos.z) + 0.4
+                    -- pos.x = math.floor(pos.x) + 0.5
+                    -- pos.z = math.floor(pos.z) + 0.5
+                    local TILE = 4
+
+                    local tilex = math.floor(pos.x / TILE) * TILE
+                    local tilez = math.floor(pos.z / TILE) * TILE
+
+                    pos.x = tilex + math.floor((pos.x - tilex)) + 1
+                    pos.z = tilez + math.floor((pos.z - tilez)) + 1
 
                     local act = _G.BufferedAction(player, nil, _G.ACTIONS.DROP, item, pos)
                     player.components.locomotor:PushAction(act, true)

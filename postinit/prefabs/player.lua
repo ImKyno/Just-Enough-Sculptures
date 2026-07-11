@@ -1,4 +1,5 @@
-local _G = GLOBAL
+local _G           = GLOBAL
+local SKETCH_CANCE = TUNING.JES_COMMON_SKETCH_CHANCE
 
 local function PlayerPostInit(inst)
     if not _G.TheWorld.ismastersim then
@@ -10,7 +11,7 @@ local function PlayerPostInit(inst)
 
         inst.components.trader.onaccept = function(inst, giver, item, ...)
             if item ~= nil and item.prefab == "reviver" and inst:HasTag("playerghost") then
-                if math.random() < TUNING.JES_COMMON_SKETCH_CHANCE then
+                if math.random() < SKETCH_CANCE then
                     local sketch = _G.SpawnPrefab("chesspiece_heart_sketch")
 
                     if giver ~= nil then

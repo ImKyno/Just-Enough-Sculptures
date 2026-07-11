@@ -1,3 +1,7 @@
+if not TUNING.JES_DEBUG_MODE then
+    return
+end
+
 local MATERIALS =
 {
     marble    = "marble",
