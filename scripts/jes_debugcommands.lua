@@ -18,6 +18,7 @@ local SKETCHES =
     "chesspiece_heart_sketch",
     "chesspiece_spike_low_sketch",
     "chesspiece_castle_sketch",
+    "chesspiece_jawsbreaker_sketch",
 }
 
 -- Gives all Modded Sketches.

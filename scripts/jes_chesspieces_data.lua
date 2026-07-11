@@ -19,6 +19,7 @@ local JES_CHESSPIECES =
     { name = "spike_med",          gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 50, offsetbgy = -50, nameoverride = "GLASSSPIKE", altprefab = true },
     { name = "spike_big",          gymweight = WEIGHT_MED, scale = 1.2, offsetx = 10, offsety = 30, offsetbgy = -40, nameoverride = "GLASSSPIKE", altprefab = true },
     { name = "castle",             gymweight = WEIGHT_MED, scale = 1.5, offsetx = 30, offsety = 45, offsetbgy = -40, nameoverride = "GLASSBLOCK" },
+    { name = "jawsbreaker",        gymweight = WEIGHT_MED, scale = 1.2 },
 
     { name = "letter_a",           gymweight = WEIGHT_LOW },
     { name = "letter_b",           gymweight = WEIGHT_LOW },

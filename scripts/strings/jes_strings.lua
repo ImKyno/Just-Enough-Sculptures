@@ -369,3 +369,28 @@ STRINGS.RECIPE_DESC.CHESSPIECE_SPIKE_BIG_DESC = "A big spike to pierce the skies
 
 STRINGS.NAMES.CHESSPIECE_CASTLE = "Carved Castle"
 STRINGS.RECIPE_DESC.CHESSPIECE_CASTLE_DESC = "A castle fit for a king."
+
+local CHESSPIECE_JAWSBREAKER =
+{
+    GENERIC      = "What a cool shark.",
+    WILLOW       = "At least this stupid shark won't bite me.",
+    WOLFGANG     = "Is mighty shark!",
+    WENDY        = "If only he could bite my heart one more time.",
+    WX78         = "HE IS NOTHING MORE THAN A HUSK. A PEDESTAL FOR WHAT HIS END",
+    WICKERBOTTOM = "A sculpture of the famous candy that could break your teeth.",
+    WOODIE       = "He does have a nice jaw, eh?",
+    WAXWELL      = "Foul creature. At last, you're trapped now.",
+    WATHGRITHR   = "The leviathan's now contained!",
+    WEBBER       = "Hey! It looks like that shark!",
+    WINONA       = "Nailed it.",
+    WORTOX       = "I told him to not mess with me. Hyuyu!",
+    WARLY        = "He won't be eating anytime soon.",
+    WORMWOOD     = "Chomper!",
+    WALTER       = "Breaker of jaws.",
+    WURT         = "Glurp... looks less scaring now.",
+    WANDA        = "I'm a sucker for this guy.",
+}
+
+STRINGS.NAMES.CHESSPIECE_JAWSBREAKER = "Jawsbreaker Figure"
+STRINGS.RECIPE_DESC.CHESSPIECE_JAWSBREAKER_DESC = "CHOMP! CHOMP! CHOMP!"
+SetItemsDescribeStrings("CHESSPIECE_JAWSBREAKER", CHESSPIECE_JAWSBREAKER)
