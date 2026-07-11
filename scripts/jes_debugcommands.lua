@@ -1,7 +1,3 @@
-if not TUNING.JES_DEBUG_MODE then
-    return
-end
-
 local MATERIALS =
 {
     marble    = "marble",
@@ -20,6 +16,8 @@ local SKETCHES =
     "chesspiece_vase_sketch",
     "chesspiece_pawn2_sketch",
     "chesspiece_heart_sketch",
+    "chesspiece_spike_low_sketch",
+    "chesspiece_castle_sketch",
 }
 
 -- Gives all Modded Sketches.

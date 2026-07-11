@@ -140,9 +140,11 @@ local function MakeChesspiece(pieceid, materialid)
             return inst
         end
 
-        inst:AddComponent("inspectable")
         inst:AddComponent("lootdropper")
         inst:AddComponent("submersible")
+
+        inst:AddComponent("inspectable")
+        inst.components.inspectable.nameoverride = JES_CHESSPIECES[pieceid].nameoverride or nil
 
         inst:AddComponent("heavyobstaclephysics")
         inst.components.heavyobstaclephysics:SetRadius(PHYSICS_RADIUS)
@@ -213,6 +215,8 @@ local function MakeBuilder(pieceid)
 
         inst.persists = false
         inst:DoTaskInTime(0, inst.Remove)
+
+        -- inst.entity:SetPristine()
 
         if not TheWorld.ismastersim then
             return inst

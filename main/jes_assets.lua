@@ -155,6 +155,30 @@ local JES_ICONS =
     "chesspiece_number_9_moonglass",
     "chesspiece_number_9_stone",
 
+    "chesspiece_symbol_ampersand",
+    "chesspiece_symbol_ampersand_moonglass",
+    "chesspiece_symbol_ampersand_stone",
+
+    "chesspiece_symbol_exclamation",
+    "chesspiece_symbol_exclamation_moonglass",
+    "chesspiece_symbol_exclamation_stone",
+
+    "chesspiece_symbol_hash",
+    "chesspiece_symbol_hash_moonglass",
+    "chesspiece_symbol_hash_stone",
+
+    "chesspiece_symbol_money",
+    "chesspiece_symbol_money_moonglass",
+    "chesspiece_symbol_money_stone",
+
+    "chesspiece_symbol_percent",
+    "chesspiece_symbol_percent_moonglass",
+    "chesspiece_symbol_percent_stone",
+
+    "chesspiece_symbol_question",
+    "chesspiece_symbol_question_moonglass",
+    "chesspiece_symbol_question_stone",
+
     "chesspiece_glommer",
     "chesspiece_glommer_moonglass",
     "chesspiece_glommer_stone",
@@ -199,6 +223,16 @@ local JES_ICONS =
     "chesspiece_heart_moonglass",
     "chesspiece_heart_stone",
     "chesspiece_heart_sketch",
+
+    "chesspiece_spike",
+    "chesspiece_spike_moonglass",
+    "chesspiece_spike_stone",
+    "chesspiece_spike_sketch",
+
+    "chesspiece_castle",
+    "chesspiece_castle_moonglass",
+    "chesspiece_castle_stone",
+    "chesspiece_castle_sketch",
 }
 
 for k, v in pairs(JES_ICONS) do

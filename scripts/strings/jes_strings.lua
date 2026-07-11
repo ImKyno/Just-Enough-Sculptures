@@ -22,8 +22,8 @@ local CHESSPIECE_NUMBER =
     WORTOX       = "A number set in stone!",
     WARLY        = "Simple, yet elegant.",
     WORMWOOD     = "Number Stone",
-    WALTER       = "It's a statue of a number.",
     WURT         = "Me knows that number, florp!",
+    WALTER       = "It's a statue of a number.",
     WANDA        = "Even numbers can stand the test of time.",
 }
 
@@ -60,8 +60,8 @@ local CHESSPIECE_LETTER =
     WORTOX       = "A letter carved forever!",
     WARLY        = "A tasteful inscription.",
     WORMWOOD     = "Letter Stone",
-    WALTER       = "Looks like a letter to me.",
     WURT         = "Is letter. Me thinks, florp.",
+    WALTER       = "Looks like a letter to me.",
     WANDA        = "A symbol preserved through time.",
 }
 
@@ -90,6 +90,45 @@ for _, letter in ipairs(CHESSPIECE_LETTERS) do
     SetItemsDescribeStrings(prefab, CHESSPIECE_LETTER)
 end
 
+local CHESSPIECE_SYMBOL =
+{
+    GENERIC      = "A statue of a symbol.",
+    WILLOW       = "A rock shaped like a symbol.",
+    WOLFGANG     = "Strong stone symbol!",
+    WENDY        = "Words fade, but stone remains.",
+    WX78         = "SYMBOL DETECTED. COMPUTING...",
+    WICKERBOTTOM = "A sculpted symbol",
+    WOODIE       = "It's a carved symbol.",
+    WAXWELL      = "A refined work of typography.",
+    WATHGRITHR   = "A rune of another age!",
+    WEBBER       = "It's a giant symbol!",
+    WINONA       = "That's some clean carving.",
+    WORTOX       = "A symbol carved forever!",
+    WARLY        = "A tasteful inscription.",
+    WORMWOOD     = "Weird Stone",
+    WURT         = "Strange rock, florp.",
+    WALTER       = "Looks like an ordinary symbol to me.",
+    WANDA        = "A curious symbol set forever in stone.",
+}
+
+local CHESSPIECE_SYMBOLS =
+{
+    { prefab = "EXCLAMATION", name = "Exclamation Mark" },
+    { prefab = "QUESTION",    name = "Question Mark"    },
+    { prefab = "AMPERSAND",   name = "Ampersand"   },
+    { prefab = "HASH",        name = "Hash"        },
+    { prefab = "PERCENT",     name = "Percentage"  },
+    { prefab = "MONEY",       name = "Money"       },
+}
+
+for _, symbol in ipairs(CHESSPIECE_SYMBOLS) do
+    local prefab = "CHESSPIECE_SYMBOL_"..symbol.prefab
+
+    STRINGS.NAMES[prefab] = symbol.name.." Figure"
+    STRINGS.RECIPE_DESC[prefab.."_DESC"] = "A sculpture of the "..symbol.name.." symbol."
+    SetItemsDescribeStrings(prefab, CHESSPIECE_SYMBOL)
+end
+
 local CHESSPIECE_GLOMMER =
 {
     GENERIC      = "It's that creature, carved in stone.",
@@ -106,8 +145,8 @@ local CHESSPIECE_GLOMMER =
     WORTOX       = "No soul to frolic with, only cold stone.",
     WARLY        = "A delightful subject, though not particularly appetizing.",
     WORMWOOD     = "Stone Friend",
-    WALTER       = "One of the friendliest creatures around.",
     WURT         = "Bug friend statue!",
+    WALTER       = "One of the friendliest creatures around.",
     WANDA        = "Time has stopped for this creature forever.",
 }
 
@@ -118,23 +157,23 @@ SetItemsDescribeStrings("CHESSPIECE_GLOMMER", CHESSPIECE_GLOMMER)
 
 local CHESSPIECE_HARP =
 {
-    GENERIC      = "PLACEHOLDER",
-    WILLOW       = "PLACEHOLDER",
-    WOLFGANG     = "PLACEHOLDER",
-    WENDY        = "PLACEHOLDER",
-    WX78         = "PLACEHOLDER",
-    WICKERBOTTOM = "PLACEHOLDER",
-    WOODIE       = "PLACEHOLDER",
-    WAXWELL      = "PLACEHOLDER",
-    WATHGRITHR   = "PLACEHOLDER",
-    WEBBER       = "PLACEHOLDER",
-    WINONA       = "PLACEHOLDER",
-    WORTOX       = "PLACEHOLDER",
-    WARLY        = "PLACEHOLDER",
-    WORMWOOD     = "PLACEHOLDER",
-    WALTER       = "PLACEHOLDER",
-    WURT         = "PLACEHOLDER",
-    WANDA        = "PLACEHOLDER",
+    GENERIC      = "Don't lose your head, or you'll end up looking like this statue.",
+    WILLOW       = "I think it'd look better with some fire on it.",
+    WOLFGANG     = "Where's puny statue's head?",
+    WENDY        = "The harp soothes my sorrow.",
+    WX78         = "HEAD MODULE MISSING",
+    WICKERBOTTOM = "A shame such statue to be in this broken state.",
+    WOODIE       = "Little angel lost its mind, eh?",
+    WAXWELL      = "I never ended up liked these ones.",
+    WATHGRITHR   = "Tragic end for the bard.",
+    WEBBER       = "Who took its head?",
+    WINONA       = "Fancy yet incomplete.",
+    WORTOX       = "Little cherub lost its marbles.",
+    WARLY        = "Poor angel has seen better days.",
+    WORMWOOD     = "Head Gone?",
+    WURT         = "It wasn't me, glurgh!",
+    WALTER       = "I wonder if i can earn the \"find the lost head\" badge with this one.",
+    WANDA        = "Looks broken in every timeline.",
 }
 
 STRINGS.NAMES.CHESSPIECE_HARP = "Harp Figure"
@@ -143,23 +182,23 @@ SetItemsDescribeStrings("CHESSPIECE_HARP", CHESSPIECE_HARP)
 
 local CHESSPIECE_ANGEL =
 {
-    GENERIC      = "PLACEHOLDER",
-    WILLOW       = "PLACEHOLDER",
-    WOLFGANG     = "PLACEHOLDER",
-    WENDY        = "PLACEHOLDER",
-    WX78         = "PLACEHOLDER",
-    WICKERBOTTOM = "PLACEHOLDER",
-    WOODIE       = "PLACEHOLDER",
-    WAXWELL      = "PLACEHOLDER",
-    WATHGRITHR   = "PLACEHOLDER",
-    WEBBER       = "PLACEHOLDER",
-    WINONA       = "PLACEHOLDER",
-    WORTOX       = "PLACEHOLDER",
-    WARLY        = "PLACEHOLDER",
-    WORMWOOD     = "PLACEHOLDER",
-    WALTER       = "PLACEHOLDER",
-    WURT         = "PLACEHOLDER",
-    WANDA        = "PLACEHOLDER",
+    GENERIC      = "The head was missing for a reason.",
+    WILLOW       = "Ha! WX-78, is this your cousin turned into stone?",
+    WOLFGANG     = "Puny statue has its puny head back.",
+    WENDY        = "The cold stare of death is relatable. ",
+    WX78         = "RESEMBLANCE NOT FOUND, LIE DETECTED",
+    WICKERBOTTOM = "A perfectly preserved piece is a rare find.",
+    WOODIE       = "Has a head, but still looks mindless, eh?",
+    WAXWELL      = "This doesn't look any better...",
+    WATHGRITHR   = "Mighty bard survived!",
+    WEBBER       = "We found its head!",
+    WINONA       = "Fancy and pricey.",
+    WORTOX       = "I prefer panflute music anyways.",
+    WARLY        = "Ready for some sweet music now.",
+    WORMWOOD     = "Head Back!",
+    WURT         = "It's complete!",
+    WALTER       = "Look Woby! We did it! That badge is ours!",
+    WANDA        = "Huh... So I'm on that timeline where this one isn't broken.",
 }
 
 STRINGS.NAMES.CHESSPIECE_ANGEL = "Angel Figure"
@@ -168,23 +207,23 @@ SetItemsDescribeStrings("CHESSPIECE_ANGEL", CHESSPIECE_ANGEL)
 
 local CHESSPIECE_PILLAR =
 {
-    GENERIC      = "PLACEHOLDER",
-    WILLOW       = "PLACEHOLDER",
-    WOLFGANG     = "PLACEHOLDER",
-    WENDY        = "PLACEHOLDER",
-    WX78         = "PLACEHOLDER",
-    WICKERBOTTOM = "PLACEHOLDER",
-    WOODIE       = "PLACEHOLDER",
-    WAXWELL      = "PLACEHOLDER",
-    WATHGRITHR   = "PLACEHOLDER",
-    WEBBER       = "PLACEHOLDER",
-    WINONA       = "PLACEHOLDER",
-    WORTOX       = "PLACEHOLDER",
-    WARLY        = "PLACEHOLDER",
-    WORMWOOD     = "PLACEHOLDER",
-    WALTER       = "PLACEHOLDER",
-    WURT         = "PLACEHOLDER",
-    WANDA        = "PLACEHOLDER",
+    GENERIC      = "Pillar me impressed, it turned out great.",
+    WILLOW       = "It needs some burn marks to be perfect.",
+    WOLFGANG     = "Mighty pillar, but Wolfgang is mightier.",
+    WENDY        = "Broken and shattered, reminds me of life itself.",
+    WX78         = "BROKEN, GOOD",
+    WICKERBOTTOM = "Roman empire's heritage in modern sculpture.",
+    WOODIE       = "Strong and sturdy, and tree looking.",
+    WAXWELL      = "I don't recall making these ones.",
+    WATHGRITHR   = "A surviving piece from Pompei.",
+    WEBBER       = "Can we make a castle with it?",
+    WINONA       = "Maxy had a keen eye for these fancy things.",
+    WORTOX       = "These columns hide a tragic backstory.",
+    WARLY        = "A restaurant would look marvelous with some of these.",
+    WORMWOOD     = "Strong Rock",
+    WURT         = "Old rock, florp.",
+    WALTER       = "A museum back at my hometown had some of these.",
+    WANDA        = "Glad I got to see these pillars before they got destroyed.",
 }
 
 STRINGS.NAMES.CHESSPIECE_PILLAR = "Carved Pillar"
@@ -193,23 +232,23 @@ SetItemsDescribeStrings("CHESSPIECE_PILLAR", CHESSPIECE_PILLAR)
 
 local CHESSPIECE_COMEDY =
 {
-    GENERIC      = "PLACEHOLDER",
-    WILLOW       = "PLACEHOLDER",
-    WOLFGANG     = "PLACEHOLDER",
-    WENDY        = "PLACEHOLDER",
-    WX78         = "PLACEHOLDER",
-    WICKERBOTTOM = "PLACEHOLDER",
-    WOODIE       = "PLACEHOLDER",
-    WAXWELL      = "PLACEHOLDER",
-    WATHGRITHR   = "PLACEHOLDER",
-    WEBBER       = "PLACEHOLDER",
-    WINONA       = "PLACEHOLDER",
-    WORTOX       = "PLACEHOLDER",
-    WARLY        = "PLACEHOLDER",
-    WORMWOOD     = "PLACEHOLDER",
-    WALTER       = "PLACEHOLDER",
-    WURT         = "PLACEHOLDER",
-    WANDA        = "PLACEHOLDER",
+    GENERIC      = "To laugh or not to laugh... is that a question?",
+    WILLOW       = "Terrifyingly funny, like a wildfire.",
+    WOLFGANG     = "Smiley statue is scary!",
+    WENDY        = "One seeks to find the funny side of existence.",
+    WX78         = "WHAT'S SO FUNNY?",
+    WICKERBOTTOM = "A well preserved sculpture of Thalia. The muse of comedy.",
+    WOODIE       = "I got a bad feeling about this lady, eh?",
+    WAXWELL      = "Everything reminds me of her.",
+    WATHGRITHR   = "Comedy carved in stone.",
+    WEBBER       = "We wonder how funny was the joke.",
+    WINONA       = "Sigh... Good to know one of us is laughing at least.",
+    WORTOX       = "I pretty sure I could make her laugh.",
+    WARLY        = "A beautiful muse statue. Fit for a queen.",
+    WORMWOOD     = "Funny Lady",
+    WURT         = "She is funny, flort.",
+    WALTER       = "I wonder if she could help me get my \"crack a joke\" badge.",
+    WANDA        = "I swear in other timeline this one was crying.",
 }
 
 STRINGS.NAMES.CHESSPIECE_COMEDY = "Comedy Figure"
@@ -218,23 +257,23 @@ SetItemsDescribeStrings("CHESSPIECE_COMEDY", CHESSPIECE_COMEDY)
 
 local CHESSPIECE_TRAGEDY =
 {
-    GENERIC      = "PLACEHOLDER",
-    WILLOW       = "PLACEHOLDER",
-    WOLFGANG     = "PLACEHOLDER",
-    WENDY        = "PLACEHOLDER",
-    WX78         = "PLACEHOLDER",
-    WICKERBOTTOM = "PLACEHOLDER",
-    WOODIE       = "PLACEHOLDER",
-    WAXWELL      = "PLACEHOLDER",
-    WATHGRITHR   = "PLACEHOLDER",
-    WEBBER       = "PLACEHOLDER",
-    WINONA       = "PLACEHOLDER",
-    WORTOX       = "PLACEHOLDER",
-    WARLY        = "PLACEHOLDER",
-    WORMWOOD     = "PLACEHOLDER",
-    WALTER       = "PLACEHOLDER",
-    WURT         = "PLACEHOLDER",
-    WANDA        = "PLACEHOLDER",
+    GENERIC      = "The tragedy side of theater.",
+    WILLOW       = "Such a drama queen.",
+    WOLFGANG     = "Wolfgang feels sad looking at statue.",
+    WENDY        = "Good to know I'm not the only sad one around here.",
+    WX78         = "HA! NOW THIS IS FUNNY!",
+    WICKERBOTTOM = "A surprisingly preserved sculpture of Melpomene. The muse of tragedy.",
+    WOODIE       = "Lucy, it's not what it looks like! I'm just helping her to stop crying!",
+    WAXWELL      = "This one resonates with my loss.",
+    WATHGRITHR   = "Tragedy immortalized in stone.",
+    WEBBER       = "Why are you crying lady?",
+    WINONA       = "I related to her.",
+    WORTOX       = "Don't look at me, it wasn't my fault.",
+    WARLY        = "Even a queen is allowed to shed a tear.",
+    WORMWOOD     = "Sad Lady",
+    WURT         = "Awww... Sad! *sob*",
+    WALTER       = "I guess the joke wasn't that funny, Woby.",
+    WANDA        = "I swear in other timeline this one was laughing.",
 }
 
 STRINGS.NAMES.CHESSPIECE_TRAGEDY = "Tragedy Figure"
@@ -243,23 +282,23 @@ SetItemsDescribeStrings("CHESSPIECE_TRAGEDY", CHESSPIECE_TRAGEDY)
 
 local CHESSPIECE_VASE =
 {
-    GENERIC      = "PLACEHOLDER",
-    WILLOW       = "PLACEHOLDER",
-    WOLFGANG     = "PLACEHOLDER",
-    WENDY        = "PLACEHOLDER",
-    WX78         = "PLACEHOLDER",
-    WICKERBOTTOM = "PLACEHOLDER",
-    WOODIE       = "PLACEHOLDER",
-    WAXWELL      = "PLACEHOLDER",
-    WATHGRITHR   = "PLACEHOLDER",
-    WEBBER       = "PLACEHOLDER",
-    WINONA       = "PLACEHOLDER",
-    WORTOX       = "PLACEHOLDER",
-    WARLY        = "PLACEHOLDER",
-    WORMWOOD     = "PLACEHOLDER",
-    WALTER       = "PLACEHOLDER",
-    WURT         = "PLACEHOLDER",
-    WANDA        = "PLACEHOLDER",
+    GENERIC      = "Looks sturdy yet fragile at the same time.",
+    WILLOW       = "I wanna break it and burn it.",
+    WOLFGANG     = "Strong, like wolfgang.",
+    WENDY        = "A strong carcass to bottle up my emotions.",
+    WX78         = "LEMME SMASH",
+    WICKERBOTTOM = "Fascinating how a delicate piece can come from such a strong material.",
+    WOODIE       = "Lucy had a few of those laying around the cabin.",
+    WAXWELL      = "A rose bouquet could fit perfectly in here.",
+    WATHGRITHR   = "Hopefully this basin can resist my singing.",
+    WEBBER       = "We promise not to get close to it.",
+    WINONA       = "They make statues out of everything nowdays.",
+    WORTOX       = "I must resist the urge to break it.",
+    WARLY        = "Versatile, could be filled with plants or soup.",
+    WORMWOOD     = "Bowl?",
+    WURT         = "Fancy bowl.",
+    WALTER       = "Someone earned the pottery badge with this.",
+    WANDA        = "How many times will i see it break into pieces?",
 }
 
 STRINGS.NAMES.CHESSPIECE_VASE = "Carved Vase"
@@ -268,50 +307,65 @@ SetItemsDescribeStrings("CHESSPIECE_VASE", CHESSPIECE_VASE)
 
 local CHESSPIECE_PAWN2 =
 {
-    GENERIC      = "PLACEHOLDER",
-    WILLOW       = "PLACEHOLDER",
-    WOLFGANG     = "PLACEHOLDER",
-    WENDY        = "PLACEHOLDER",
-    WX78         = "PLACEHOLDER",
-    WICKERBOTTOM = "PLACEHOLDER",
-    WOODIE       = "PLACEHOLDER",
-    WAXWELL      = "PLACEHOLDER",
-    WATHGRITHR   = "PLACEHOLDER",
-    WEBBER       = "PLACEHOLDER",
-    WINONA       = "PLACEHOLDER",
-    WORTOX       = "PLACEHOLDER",
-    WARLY        = "PLACEHOLDER",
-    WORMWOOD     = "PLACEHOLDER",
-    WALTER       = "PLACEHOLDER",
-    WURT         = "PLACEHOLDER",
-    WANDA        = "PLACEHOLDER",
+    GENERIC      = "Get pawned.",
+    WILLOW       = "With a fire on top would look better.",
+    WOLFGANG     = "Puniest piece in chess.",
+    WENDY        = "We are nothing but pawns in the chess of life.",
+    WX78         = "CARVED STRUCTURE IDENTIFIED AS PAWN",
+    WICKERBOTTOM = "With the right moves, any pawn can become royalty.",
+    WOODIE       = "I could totally carve this in wood.",
+    WAXWELL      = "Fitting.",
+    WATHGRITHR   = "Admirable duty of pawns, their sacrifice on the board won't go unnoticed.",
+    WEBBER       = "This statue has a funny hat.",
+    WINONA       = "So that's how she sees us?",
+    WORTOX       = "They are easily disposable. Hyuyu!",
+    WARLY        = "Pawns are the backbone of any civilization.",
+    WORMWOOD     = "Nice Hat!",
+    WURT         = "Funny looking statue, florp.",
+    WALTER       = "Whoever made this, was a big fan of chess.",
+    WANDA        = "Stopped caring about chess a long time ago.",
 }
 
 STRINGS.NAMES.CHESSPIECE_PAWN2 = "\"The Pawn\" Figure"
-STRINGS.RECIPE_DESC.CHESSPIECE_PAWN2_DESC = "The weakeast piece in the board can turn into the most powerful one."
+STRINGS.RECIPE_DESC.CHESSPIECE_PAWN2_DESC = "The weakest piece on the board can become the most powerful one."
 SetItemsDescribeStrings("CHESSPIECE_PAWN2", CHESSPIECE_PAWN2)
 
 local CHESSPIECE_HEART =
 {
-    GENERIC      = "PLACEHOLDER",
-    WILLOW       = "PLACEHOLDER",
-    WOLFGANG     = "PLACEHOLDER",
-    WENDY        = "PLACEHOLDER",
-    WX78         = "PLACEHOLDER",
-    WICKERBOTTOM = "PLACEHOLDER",
-    WOODIE       = "PLACEHOLDER",
-    WAXWELL      = "PLACEHOLDER",
-    WATHGRITHR   = "PLACEHOLDER",
-    WEBBER       = "PLACEHOLDER",
-    WINONA       = "PLACEHOLDER",
-    WORTOX       = "PLACEHOLDER",
-    WARLY        = "PLACEHOLDER",
-    WORMWOOD     = "PLACEHOLDER",
-    WALTER       = "PLACEHOLDER",
-    WURT         = "PLACEHOLDER",
-    WANDA        = "PLACEHOLDER",
+    GENERIC      = "I heart you! That's how the phrase goes, right?",
+    WILLOW       = "Make it fiery and we got a deal.",
+    WOLFGANG     = "I got one of those, strong and mighty.",
+    WENDY        = "Mine was shattered by the time Abigail was gone.",
+    WX78         = "FLESHLINGS NEED THOSE, NOT ME ANYMORE",
+    WICKERBOTTOM = "There's no solid origin of this shape, but has become a staple at this point.",
+    WOODIE       = "I used to carve those on trees with Lucy.",
+    WAXWELL      = "Mine's been stone cold for so long.",
+    WATHGRITHR   = "The power of love is strong.",
+    WEBBER       = "Hey! we know how to weave that shape with silk!",
+    WINONA       = "Maxwell lacks one.",
+    WORTOX       = "Immortalized love carved in stone.",
+    WARLY        = "The secret to every recipe, is love.",
+    WORMWOOD     = "Love Rock",
+    WALTER       = "Carving this was a work of love.",
+    WURT         = "I love the love shaped statue!",
+    WANDA        = "I got no time for sentimentalities.",
 }
 
 STRINGS.NAMES.CHESSPIECE_HEART = "Heart Figure"
 STRINGS.RECIPE_DESC.CHESSPIECE_HEART_DESC = "Take heart and do not relent!"
 SetItemsDescribeStrings("CHESSPIECE_HEART", CHESSPIECE_HEART)
+
+STRINGS.NAMES.CHESSPIECE_SPIKE_LOW = "Carved Spike"
+STRINGS.NAMES.CHESSPIECE_SPIKE_LOW_ALT = "Carved Spike (Short)"
+STRINGS.RECIPE_DESC.CHESSPIECE_SPIKE_LOW_DESC = "A spiky situation."
+
+STRINGS.NAMES.CHESSPIECE_SPIKE_MED = "Carved Spike"
+STRINGS.NAMES.CHESSPIECE_SPIKE_MED_ALT = "Carved Spike (Medium)"
+STRINGS.RECIPE_DESC.CHESSPIECE_SPIKE_MED_DESC = "Careful to not get pierced."
+
+STRINGS.NAMES.CHESSPIECE_SPIKE_BIG = "Carved Spike"
+STRINGS.NAMES.CHESSPIECE_SPIKE_BIG_ALT = "Carved Spike (Tall)"
+STRINGS.RECIPE_DESC.CHESSPIECE_SPIKE_BIG_DESC = "A big spike to pierce the skies."
+
+STRINGS.NAMES.CHESSPIECE_CASTLE = "Carved Castle"
+STRINGS.RECIPE_DESC.CHESSPIECE_CASTLE_DESC = "A castle fit for a king."

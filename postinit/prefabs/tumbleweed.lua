@@ -38,6 +38,11 @@ local function TumbleweedPostInit(inst)
         if math.random() < SKETCH_CANCE + 0.04  then
             _G.SpawnPrefab("chesspiece_pawn2_sketch").Transform:SetPosition(x, y, z)
         end
+
+        -- WOW. You don't have friends and had to come here to get a heart statue, do you?
+        if math.random() < SKETCH_CANCE + 0.04  then
+            _G.SpawnPrefab("chesspiece_heart_sketch").Transform:SetPosition(x, y, z)
+        end
     end)
 end
 

@@ -1,21 +1,20 @@
 local _G              = GLOBAL
 local TECH            = _G.TECH
-local TECH_INGREDIENT = _G.TECH_INGREDIENT
 local Ingredient      = _G.Ingredient
 local RecipeFilter    = require("recipes_filter")
 local ModAtlas        = "images/inventoryimages/jes_inventoryimages.xml"
 
 -- Generic function to create chesspiece recipes.
-local function AddChesspieceRecipe(name, lost)
+local function AddChesspieceRecipe(name, altname, lost)
     AddRecipe2("chesspiece_"..name.."_builder",
     {
-        Ingredient(TECH_INGREDIENT.SCULPTING, 2),
+        Ingredient(_G.TECH_INGREDIENT.SCULPTING, 2),
         Ingredient("rocks", 2)
     },
     lost and TECH.LOST or TECH.SCULPTING_ONE,
     {
         nounlock     = true,
-        nameoverride = "chesspiece_"..name,
+        nameoverride = altname and "chesspiece_"..name.."_alt" or "chesspiece_"..name,
         description  = "chesspiece_"..name.."_desc",
         actionstr    = "SCULPTING",
         atlas        = ModAtlas,
@@ -26,15 +25,19 @@ local function AddChesspieceRecipe(name, lost)
     })
 end
 
-AddChesspieceRecipe("pillar",  true)
-AddChesspieceRecipe("vase",    true)
-AddChesspieceRecipe("harp",    true)
-AddChesspieceRecipe("angel",   true)
-AddChesspieceRecipe("pawn2",   true)
-AddChesspieceRecipe("comedy",  true)
-AddChesspieceRecipe("tragedy", true)
-AddChesspieceRecipe("glommer", true)
-AddChesspieceRecipe("heart",   true)
+AddChesspieceRecipe("spike_low", true,  true)
+AddChesspieceRecipe("spike_med", true,  true)
+AddChesspieceRecipe("spike_big", true,  true)
+AddChesspieceRecipe("castle",    false, true)
+AddChesspieceRecipe("pillar",    false, true)
+AddChesspieceRecipe("vase",      false, true)
+AddChesspieceRecipe("harp",      false, true)
+AddChesspieceRecipe("angel",     false, true)
+AddChesspieceRecipe("pawn2",     false, true)
+AddChesspieceRecipe("comedy",    false, true)
+AddChesspieceRecipe("tragedy",   false, true)
+AddChesspieceRecipe("glommer",   false, true)
+AddChesspieceRecipe("heart",     false, true)
 
 AddChesspieceRecipe("letter_a")
 AddChesspieceRecipe("letter_b")
@@ -73,3 +76,10 @@ AddChesspieceRecipe("number_6")
 AddChesspieceRecipe("number_7")
 AddChesspieceRecipe("number_8")
 AddChesspieceRecipe("number_9")
+
+AddChesspieceRecipe("symbol_exclamation")
+AddChesspieceRecipe("symbol_question")
+AddChesspieceRecipe("symbol_ampersand")
+AddChesspieceRecipe("symbol_money")
+AddChesspieceRecipe("symbol_percent")
+AddChesspieceRecipe("symbol_hash")

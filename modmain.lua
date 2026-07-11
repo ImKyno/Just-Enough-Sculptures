@@ -30,15 +30,15 @@ if TUNING.JES_DEBUG_MODE then
 
                 if not player.sg:HasStateTag("busy") and self:CanAccessItem(item) and playercontroller then
                     local pos = playercontroller:GetRemotePredictPosition() or player:GetPosition()
-                    
-                    pos.x = math.floor(pos.x) + 0.5
-                    pos.z = math.floor(pos.z) + 0.5
+
+                    pos.x = math.floor(pos.x) + 0.4
+                    pos.z = math.floor(pos.z) + 0.4
 
                     local act = _G.BufferedAction(player, nil, _G.ACTIONS.DROP, item, pos)
                     player.components.locomotor:PushAction(act, true)
                 end
             else
-                DropItemFromInvTile(self, item, single, ...)
+                _DropItemFromInvTile(self, item, single, ...)
             end
         end
     end)
