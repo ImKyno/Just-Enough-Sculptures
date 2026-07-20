@@ -37,6 +37,10 @@ local function GetSketchIDFromName(name)
     end
 end
 
+local function OnSave(inst, data)
+    data.sketchitem = JES_SKETCHES[inst.sketchid].item
+end
+
 local function OnLoad(inst, data)
     if not data then
         inst.sketchid = GetSketchIDFromName(inst.components.named.name) or 1
@@ -57,10 +61,6 @@ local function OnLoad(inst, data)
     if JES_SKETCHES[inst.sketchid].image ~= nil then
         inst.components.inventoryitem:ChangeImageName(JES_SKETCHES[inst.sketchid].image)
     end
-end
-
-local function OnSave(inst, data)
-    data.sketchitem = JES_SKETCHES[inst.sketchid].item
 end
 
 local function GetRecipeName(inst)
@@ -88,8 +88,6 @@ local function fn()
     inst:AddTag("sketch")
     inst:AddTag("_named")
 
-    inst:SetPrefabName("sketch")
-
     inst.pickupsound = "paper"
 
     inst.entity:SetPristine()
@@ -110,13 +108,13 @@ local function fn()
     inst:AddComponent("fuel")
     inst.components.fuel.fuelvalue = TUNING.SMALL_FUEL
 
-    inst.OnLoad = OnLoad
-    inst.OnSave = OnSave
-
     inst.sketchid = 1
 
     inst.GetRecipeName = GetRecipeName
     inst.GetSpecificSketchPrefab = GetSpecificSketchPrefab
+
+    inst.OnSave = OnSave
+    inst.OnLoad = OnLoad
 
     MakeHauntableLaunch(inst)
 
@@ -135,7 +133,6 @@ local function MakeSketchPrefab(sketchid)
 
         inst.components.named:SetName(subfmt(STRINGS.NAMES.SKETCH,
         {
-            -- item = STRINGS.NAMES[string.upper(JES_SKETCHES[sketchid].recipe)]
             item = STRINGS.NAMES[string.upper(JES_SKETCHES[inst.sketchid].item)]
         }))
 
@@ -148,8 +145,6 @@ local function MakeSketchPrefab(sketchid)
 end
 
 local JES_SKETCHES_DATA = {}
-
-table.insert(JES_SKETCHES_DATA, Prefab("sketch", fn, assets))
 
 for i, v in ipairs(JES_SKETCHES) do
     local temp_assets = assets

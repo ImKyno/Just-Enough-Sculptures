@@ -1,15 +1,15 @@
 name                           = "Just Enough Statues"
-version                        = "1.0-A"
+version                        = "1.1-A"
 
 description                    =
 [[
 󰀏 Adds brand-new Sculptures to the Potter's Wheel!
 
-󰀌 Mod Version: 1.0-A
+󰀌 Mod Version: 1.1-A
 󰀧 Update: Mod Launch
 ]]
 
-author                         = "Kyno 󰀃"
+author                         = "Kyno, glooms and Pep 󰀃"
 api_version                    = 10
 priority                       = -20
 

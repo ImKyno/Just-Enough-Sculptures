@@ -236,17 +236,6 @@ local JES_ICONS =
 }
 
 for k, v in pairs(JES_ICONS) do
-    RegisterInventoryItemAtlas("images/inventoryimages/jes_inventoryimages.xml", v..".tex")
-end
-
--- Hack for mod items not appearing in Mini Signs.
-local _GetInventoryItemAtlas = _G.GetInventoryItemAtlas
-_G.GetInventoryItemAtlas = function(name, ...)
-    local myatlas = resolvefilepath("images/inventoryimages/jes_inventoryimages.xml")
-
-    if _G.TheSim:AtlasContains(myatlas, name) then
-        return myatlas
-    end
-
-    return _GetInventoryItemAtlas(name, ...)
+    RegisterInventoryItemAtlas(resolvefilepath("images/inventoryimages/jes_inventoryimages.xml"), v..".tex")
+    RegisterInventoryItemAtlas(resolvefilepath("images/inventoryimages/jes_inventoryimages.xml"), _G.hash(v..".tex"))
 end

@@ -2,7 +2,6 @@ local _G              = GLOBAL
 local TECH            = _G.TECH
 local Ingredient      = _G.Ingredient
 local RecipeFilter    = require("recipes_filter")
-local ModAtlas        = "images/inventoryimages/jes_inventoryimages.xml"
 
 -- Generic function to create chesspiece recipes.
 local function AddChesspieceRecipe(name, altname, lost)
@@ -17,7 +16,6 @@ local function AddChesspieceRecipe(name, altname, lost)
         nameoverride = altname and "chesspiece_"..name.."_alt" or "chesspiece_"..name,
         description  = "chesspiece_"..name.."_desc",
         actionstr    = "SCULPTING",
-        atlas        = ModAtlas,
         image        = "chesspiece_"..name..".tex",
     },
     {
