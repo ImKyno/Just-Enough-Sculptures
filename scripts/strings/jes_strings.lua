@@ -1,3 +1,31 @@
+--[[
+-- TEMPLATE
+local CHESSPIECE_TEMPLATE =
+{
+    GENERIC      =
+    WILLOW       =
+    WOLFGANG     =
+    WENDY        =
+    WX78         =
+    WICKERBOTTOM =
+    WOODIE       =
+    WAXWELL      =
+    WATHGRITHR   =
+    WEBBER       =
+    WINONA       =
+    WORTOX       =
+    WARLY        =
+    WORMWOOD     =
+    WURT         =
+    WALTER       =
+    WANDA        =
+}
+
+STRINGS.NAMES.CHESSPIECE_TEMPLATE = "TEMPLATE NAME"
+STRINGS.RECIPE_DESC.CHESSPIECE_TEMPLATE_DESC = "TEMPLATE DESCRIPTION"
+SetItemsDescribeStrings("CHESSPIECE_TEMPLATE", CHESSPIECE_TEMPLATE)
+]]--
+
 STRINGS.JES_STRINGS = {}
 
 local function SetItemsDescribeStrings(item, strings)
@@ -394,3 +422,53 @@ local CHESSPIECE_JAWSBREAKER =
 STRINGS.NAMES.CHESSPIECE_JAWSBREAKER = "Jawsbreaker Figure"
 STRINGS.RECIPE_DESC.CHESSPIECE_JAWSBREAKER_DESC = "CHOMP! CHOMP! CHOMP!"
 SetItemsDescribeStrings("CHESSPIECE_JAWSBREAKER", CHESSPIECE_JAWSBREAKER)
+
+local CHESSPIECE_SPIDERQUEEN =
+{
+    GENERIC      = "Statue fit for a queen.",
+    WILLOW       = "Ew! Burnt it!",
+    WOLFGANG     = "Wolfgang won't get close to it.",
+    WENDY        = "Royalty immortalized in stone.",
+    WX78         = "DOWN WITH THE QUEEN",
+    WICKERBOTTOM = "Oh dear, even as a statue it imposes fright.",
+    WOODIE       = "Good thing we squished her, am I right Lucy?",
+    WAXWELL      = "At least she's not spreading spiders everywhere anymore.",
+    WATHGRITHR   = "Her reign of terror has come to an end.",
+    WEBBER       = "She was being mean to us!",
+    WINONA       = "I can only deal with one kind of queen at a time. Glad this one was squished.",
+    WORTOX       = "Royalty got squished.",
+    WARLY        = "My kitchen is pest free once again.",
+    WORMWOOD     = "Leggy bug No More",
+    WURT         = "She queen of rocks now, florp.",
+    WALTER       = "Good thing I always carry my bug spray.",
+    WANDA        = "Queen or not, your time here has ended.",
+}
+
+STRINGS.NAMES.CHESSPIECE_SPIDERQUEEN = "Spider Queen Figure"
+STRINGS.RECIPE_DESC.CHESSPIECE_SPIDERQUEEN_DESC = "Her reign of terror has come to an end."
+SetItemsDescribeStrings("CHESSPIECE_SPIDERQUEEN", CHESSPIECE_SPIDERQUEEN)
+
+local CHESSPIECE_SPAT =
+{
+    GENERIC      = "Snot a threat anymore.",
+    WILLOW       = "Yuck... it's oozing everywhere.",
+    WOLFGANG     = "Puny sheep didn't stand a chance.",
+    WENDY        = "It's life dripped away in the most disgusting way.",
+    WX78         = "FILTHY CREATURE",
+    WICKERBOTTOM = "Astonishing technique of making a solid object look slimy.",
+    WOODIE       = "We barely got out from that sticky situation, eh?",
+    WAXWELL      = "Beyond foul.",
+    WATHGRITHR   = "This nasty creature won't pester us again.",
+    WEBBER       = "Icky and sticky.",
+    WINONA       = "This big guy won't get its slimy nose on my machines anymore.",
+    WORTOX       = "The snot is part of its personality.",
+    WARLY        = "Mon Dieu, that was a rowdy lamb.",
+    WORMWOOD     = "Runny Nose Statue",
+    WURT         = "BAAAAH! Rock, florp.",
+    WALTER       = "Even the statue needs a tissue!",
+    WANDA        = "Next time, keep the phlegm to yourself.",
+}
+
+STRINGS.NAMES.CHESSPIECE_SPAT = "Ewecus Figure"
+STRINGS.RECIPE_DESC.CHESSPIECE_SPAT_DESC = "Snot around and stone out!"
+SetItemsDescribeStrings("CHESSPIECE_SPAT", CHESSPIECE_SPAT)

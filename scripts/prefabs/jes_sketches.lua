@@ -19,6 +19,8 @@ local JES_SKETCHES =
     { item = "chesspiece_spike_big",   recipe = "chesspiece_spike_big_builder",   image = "chesspiece_spike_sketch"       },
     { item = "chesspiece_castle",      recipe = "chesspiece_castle_builder",      image = "chesspiece_castle_sketch"      },
     { item = "chesspiece_jawsbreaker", recipe = "chesspiece_jawsbreaker_builder", image = "chesspiece_jawsbreaker_sketch" },
+    { item = "chesspiece_spiderqueen", recipe = "chesspiece_spiderqueen_builder", image = "chesspiece_spiderqueen_sketch" },
+    { item = "chesspiece_spat",        recipe = "chesspiece_spat_builder",        image = "chesspiece_spat_sketch"        },
 }
 
 local function GetSketchID(item)

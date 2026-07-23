@@ -37,6 +37,8 @@ AddChesspieceRecipe("tragedy",     false, true)
 AddChesspieceRecipe("glommer",     false, true)
 AddChesspieceRecipe("heart",       false, true)
 AddChesspieceRecipe("jawsbreaker", false, true)
+AddChesspieceRecipe("spat",        false, true)
+AddChesspieceRecipe("spiderqueen", false, true)
 
 AddChesspieceRecipe("letter_a")
 AddChesspieceRecipe("letter_b")

@@ -8,6 +8,8 @@ local INIT_POSTINIT_PREFABS =
     "player",
     "sculptingtable",
     "shark",
+    "spat",
+    "spiderqueen",
     "statue_marble",
     "statueharp",
     "tumbleweed",
