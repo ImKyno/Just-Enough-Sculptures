@@ -22,6 +22,7 @@ local JES_CHESSPIECES =
     { name = "jawsbreaker",        gymweight = WEIGHT_MED },
     { name = "spiderqueen",        gymweight = WEIGHT_MED, scale = 1.2, offsetx = 10, offsety = 30, offsetbgy = -50 },
     { name = "spat",               gymweight = WEIGHT_MED, scale = 1.3, offsetx = 25, offsety = 30, offsetbgy = -50 },
+    { name = "critters",           gymweight = WEIGHT_MED, scale = 1.3, offsetx = 10, offsety = 40, offsetbgy = -50 },
 
     { name = "letter_a",           gymweight = WEIGHT_LOW },
     { name = "letter_b",           gymweight = WEIGHT_LOW },

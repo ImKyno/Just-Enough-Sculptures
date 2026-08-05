@@ -1,5 +1,5 @@
 local _G            = GLOBAL
-local SKETCH_CHANCE = TUNING.JES_RARE_SKETCH_CHANCE
+local SKETCH_CHANCE = TUNING.JES_ALWAYS_SKETCH_CHANCE
 
 local function SpiderQueenPostInit(inst)
     if not _G.TheWorld.ismastersim then
