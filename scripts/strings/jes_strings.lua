@@ -497,3 +497,28 @@ local CHESSPIECE_CRITTERS =
 STRINGS.NAMES.CHESSPIECE_CRITTERS = "Critters Figure"
 STRINGS.RECIPE_DESC.CHESSPIECE_CRITTERS_DESC = "Whenever you need a hug, they will be there for you."
 SetItemsDescribeStrings("CHESSPIECE_CRITTERS", CHESSPIECE_CRITTERS)
+
+local CHESSPIECE_CHESTER =
+{
+    GENERIC      = "Such clever animals, I'm sure they like each other.",
+    WILLOW       = "I like the fire breathing one.",
+    WOLFGANG     = "Mighty rock with fuzzy pets!",
+    WENDY        = "This world need strong families, so no burden will separate them.",
+    WX78         = "ERROR: CUTENESS OVERLOAD",
+    WICKERBOTTOM = "Awww, aren't you a cute bunch.",
+    WOODIE       = "Band of buddies, you all doing good there, eh?",
+    WAXWELL      = "Wait, I didn't know they are that many.",
+    WATHGRITHR   = "A crowd worth of my stage!",
+    WEBBER       = "We like them, makes us feel better.",
+    WINONA       = "That's a bunch of little fellas.",
+    WORTOX       = "Fuzzy companions sticked together. Hyuyu!",
+    WARLY        = "Cooking for such pet party would be magnificent!",
+    WORMWOOD     = "Lots Of Friends!",
+    WURT         = "Only my fish friend is missing there, florp.",
+    WALTER       = "Look, Woby! Your friends are there!",
+    WANDA        = "Capturing all these little creatures in one place must be time consuming.",
+}
+
+STRINGS.NAMES.CHESSPIECE_CHESTER = "Chester Figure"
+STRINGS.RECIPE_DESC.CHESSPIECE_CHESTER_DESC = "The survivor's best friend!"
+SetItemsDescribeStrings("CHESSPIECE_CHESTER", CHESSPIECE_CHESTER)
