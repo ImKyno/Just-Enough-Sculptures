@@ -15,7 +15,7 @@ local JES_CHESSPIECES =
     { name = "vase",               gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 60, offsetbgy = -70 },
     { name = "pawn2",              gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 40, offsetbgy = -50 },
     { name = "heart",              gymweight = WEIGHT_MED },
-    { name = "spike_low",          gymweight = WEIGHT_LOW, scale = 1.8, offsetx = 55, nameoverride = "GLASSSPIKE", altprefab = true },
+    { name = "spike_low",          gymweight = WEIGHT_LOW, scale = 1.8, offsetx = 55,                                nameoverride = "GLASSSPIKE", altprefab = true },
     { name = "spike_med",          gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 50, offsetbgy = -50, nameoverride = "GLASSSPIKE", altprefab = true },
     { name = "spike_big",          gymweight = WEIGHT_MED, scale = 1.2, offsetx = 10, offsety = 30, offsetbgy = -40, nameoverride = "GLASSSPIKE", altprefab = true },
     { name = "castle",             gymweight = WEIGHT_MED, scale = 1.5, offsetx = 30, offsety = 45, offsetbgy = -40, nameoverride = "GLASSBLOCK" },
@@ -23,7 +23,8 @@ local JES_CHESSPIECES =
     { name = "spiderqueen",        gymweight = WEIGHT_MED, scale = 1.2, offsetx = 10, offsety = 30, offsetbgy = -50 },
     { name = "spat",               gymweight = WEIGHT_MED, scale = 1.3, offsetx = 25, offsety = 30, offsetbgy = -50 },
     { name = "critters",           gymweight = WEIGHT_MED, scale = 1.3, offsetx = 10, offsety = 40, offsetbgy = -50 },
-    { name = "chester",            gymweight = WEIGHT_MED, scale = 1.3, offsetx = 10, offsety = 40, offsetbgy = -50 },
+    { name = "chester",            gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 30, offsetbgy = -40 },
+    { name = "shadowchess",        gymweight = WEIGHT_MED, scale = 1.3, offsetx = 20, offsety = 30, offsetbgy = -10 },
 
     { name = "letter_a",           gymweight = WEIGHT_LOW },
     { name = "letter_b",           gymweight = WEIGHT_LOW },

@@ -3,11 +3,13 @@ local _G = GLOBAL
 local INIT_POSTINIT_PREFABS =
 {
     "antlion",
+    "chester",
     "critterlab",
     "glommer",
     "marblepillar",
     "player",
     "sculptingtable",
+    "shadowchesspieces",
     "shark",
     "spat",
     "spiderqueen",

@@ -1,11 +1,11 @@
 name                           = "Just Enough Statues"
-version                        = "1.4-A"
+version                        = "1.5-A"
 
 description                    =
 [[
 󰀏 Adds brand-new Sculptures to the Potter's Wheel!
 
-󰀌 Mod Version: 1.4-A
+󰀌 Mod Version: 1.5-A
 󰀧 Update: Mod Launch
 ]]
 

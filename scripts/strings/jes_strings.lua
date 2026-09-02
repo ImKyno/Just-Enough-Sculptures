@@ -500,25 +500,50 @@ SetItemsDescribeStrings("CHESSPIECE_CRITTERS", CHESSPIECE_CRITTERS)
 
 local CHESSPIECE_CHESTER =
 {
-    GENERIC      = "Such clever animals, I'm sure they like each other.",
-    WILLOW       = "I like the fire breathing one.",
-    WOLFGANG     = "Mighty rock with fuzzy pets!",
-    WENDY        = "This world need strong families, so no burden will separate them.",
-    WX78         = "ERROR: CUTENESS OVERLOAD",
-    WICKERBOTTOM = "Awww, aren't you a cute bunch.",
-    WOODIE       = "Band of buddies, you all doing good there, eh?",
-    WAXWELL      = "Wait, I didn't know they are that many.",
-    WATHGRITHR   = "A crowd worth of my stage!",
-    WEBBER       = "We like them, makes us feel better.",
-    WINONA       = "That's a bunch of little fellas.",
-    WORTOX       = "Fuzzy companions sticked together. Hyuyu!",
-    WARLY        = "Cooking for such pet party would be magnificent!",
-    WORMWOOD     = "Lots Of Friends!",
-    WURT         = "Only my fish friend is missing there, florp.",
-    WALTER       = "Look, Woby! Your friends are there!",
-    WANDA        = "Capturing all these little creatures in one place must be time consuming.",
+    GENERIC      = "My little buddy, carved in stone.",
+    WILLOW       = "At least it won't get in the way of my fire.",
+    WOLFGANG     = "Chester is mighty friend!",
+    WENDY        = "Even stone cannot erase a cherished companion.",
+    WX78         = "EXTERNAL STORAGE DRIVE IMMORTALIZED IN STONE",
+    WICKERBOTTOM = "A remarkably faithful sculpture of a beloved companion.",
+    WOODIE       = "That's our little buddy, eh?",
+    WAXWELL      = "Even in stone, he remains surprisingly endearing.",
+    WATHGRITHR   = "A loyal companion immortalized in stone!",
+    WEBBER       = "It's our little walking chest!",
+    WINONA       = "Now that's a good-looking little fella.",
+    WORTOX       = "A boxy buddy carved in stone! Hyuyu!",
+    WARLY        = "A charming likeness of an even more charming companion.",
+    WORMWOOD     = "Stone Buddy",
+    WURT         = "Friend that carries stuff!",
+    WALTER       = "Look, Woby! It's Chester!",
+    WANDA        = "Some friends are worth remembering through every timeline.",
 }
 
 STRINGS.NAMES.CHESSPIECE_CHESTER = "Chester Figure"
 STRINGS.RECIPE_DESC.CHESSPIECE_CHESTER_DESC = "The survivor's best friend!"
 SetItemsDescribeStrings("CHESSPIECE_CHESTER", CHESSPIECE_CHESTER)
+
+local CHESSPIECE_SHADOWCHESS =
+{
+    GENERIC      = "Three figures from a game best left unfinished.",
+    WILLOW       = "They look like they'd burn nicely.",
+    WOLFGANG     = "Three spooky chess pieces! Wolfgang not afraid!",
+    WENDY        = "Three shadows trapped in an eternal game.",
+    WX78         = "HOSTILE SHADOW ENTITIES IMMORTALIZED IN STONE",
+    WICKERBOTTOM = "A curious trio of supernatural chess pieces.",
+    WOODIE       = "Three creepy pieces, eh? Don't much like the look of 'em.",
+    WAXWELL      = "I know those shadows all too well.",
+    WATHGRITHR   = "Three mighty foes!",
+    WEBBER       = "They look scary... but they're just statues, right?",
+    WINONA       = "That's some seriously ominous stonework.",
+    WORTOX       = "Three shadowy friends frozen in a game! Hyuyu!",
+    WARLY        = "A rather ominous set of chess pieces.",
+    WORMWOOD     = "Scary!",
+    WURT         = "Scary sculptures, florp.",
+    WALTER       = "At least they won't move now, right?",
+    WANDA        = "Three pieces, forever trapped in their final move.",
+}
+
+STRINGS.NAMES.CHESSPIECE_SHADOWCHESS = "Shadow Pieces Figure"
+STRINGS.RECIPE_DESC.CHESSPIECE_SHADOWCHESS_DESC = "Three pieces bound to the eternal game."
+SetItemsDescribeStrings("CHESSPIECE_SHADOWCHESS", CHESSPIECE_SHADOWCHESS)

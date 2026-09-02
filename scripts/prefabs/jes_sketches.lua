@@ -23,6 +23,7 @@ local JES_SKETCHES =
     { item = "chesspiece_spat",        recipe = "chesspiece_spat_builder",        image = "chesspiece_spat_sketch"        },
     { item = "chesspiece_critters",    recipe = "chesspiece_critters_builder",    image = "chesspiece_critters_sketch"    },
     { item = "chesspiece_chester",     recipe = "chesspiece_chester_builder",     image = "chesspiece_chester_sketch"     },
+    { item = "chesspiece_shadowchess", recipe = "chesspiece_shadowchess_builder", image = "chesspiece_shadowchess_sketch" },
 }
 
 local function GetSketchID(item)

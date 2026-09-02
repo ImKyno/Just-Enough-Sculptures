@@ -41,6 +41,7 @@ AddChesspieceRecipe("chester",     false, true)
 AddChesspieceRecipe("critters",    false, true)
 AddChesspieceRecipe("spat",        false, true)
 AddChesspieceRecipe("spiderqueen", false, true)
+AddChesspieceRecipe("shadowchess", false, true)
 
 AddChesspieceRecipe("letter_a")
 AddChesspieceRecipe("letter_b")

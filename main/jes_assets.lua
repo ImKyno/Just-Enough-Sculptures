@@ -258,6 +258,11 @@ local JES_ICONS =
     "chesspiece_chester_moonglass",
     "chesspiece_chester_stone",
     "chesspiece_chester_sketch",
+
+    "chesspiece_shadowchess",
+    "chesspiece_shadowchess_moonglass",
+    "chesspiece_shadowchess_stone",
+    "chesspiece_shadowchess_sketch",
 }
 
 for k, v in pairs(JES_ICONS) do

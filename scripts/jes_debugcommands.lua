@@ -27,6 +27,7 @@ local SKETCHES =
     "chesspiece_spat_sketch",
     "chesspiece_critters_sketch",
     "chesspiece_chester_sketch",
+    "chesspiece_shadowchess_sketch",
 }
 
 -- Gives all Modded Sketches.
