@@ -34,6 +34,22 @@ local function SetItemsDescribeStrings(item, strings)
     end
 end
 
+local function SetItemsDescribeMultiStrings(item, ...)
+    local descriptions = { ... }
+
+    for _, data in ipairs(descriptions) do
+        local strings = data.strings
+        local key = data.key
+
+        for character, str in pairs(strings) do
+            local character_strings = STRINGS.CHARACTERS[string.upper(character)]
+
+            character_strings.DESCRIBE[string.upper(item)] = character_strings.DESCRIBE[string.upper(item)] or {}
+            character_strings.DESCRIBE[string.upper(item)][key] = str
+        end
+    end
+end
+
 local CHESSPIECE_NUMBER =
 {
     GENERIC      = "A statue of a numeral.",
